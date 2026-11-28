@@ -20,10 +20,21 @@ I am an experienced business development and enterprise growth professional spec
 - **Website**: https://patricknillescom.wordpress.com/
 - **LinkedIn**: https://www.linkedin.com/in/patricknilles/
 - **Medium**: https://medium.com/@patricknilles
+- **YouTube**: https://www.youtube.com/@patrick-nilles
+- **Professional website**: https://sites.google.com/view/patrick-nilles/
+- **Business commentary on X**: https://x.com/PairsGuy
 
 ## Selected Writing
 
-Articles and insights on enterprise growth, workforce strategy, AI adoption, and strategic partnerships are published on [Medium](https://medium.com/@patricknilles).
+Articles and insights on enterprise growth, workforce strategy, AI adoption, and strategic partnerships are published on [Medium](https://medium.com/@patricknilles) and [WordPress](https://patricknillescom.wordpress.com/).
+
+- [How to build strategic partnerships that actually generate revenue](https://patricknillescom.wordpress.com/2026/11/25/strategic-partnerships-that-generate-revenue/)
+- [A better way to evaluate enterprise sales forecasts](https://patricknillescom.wordpress.com/2026/11/25/enterprise-sales-forecast-evidence/)
+- [AI agents and enterprise access](https://patricknillescom.wordpress.com/2026/11/25/ai-agent-identity-enterprise-access/)
+
+## Open resource project
+
+The [workforce investment calculator and AI adoption framework source](docs/index.html) contains a transparent scenario model with adjustable hiring assumptions and no data collection.
 
 ---
 
