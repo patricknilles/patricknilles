@@ -34,7 +34,9 @@ Articles and insights on enterprise growth, workforce strategy, AI adoption, and
 
 ## Open resource project
 
-The [workforce investment calculator and AI adoption framework source](docs/index.html) contains a transparent scenario model with adjustable hiring assumptions and no data collection.
+- [Interactive workforce investment calculator](https://patricknilles.github.io/patricknilles/#calculator): a transparent scenario model with adjustable hiring assumptions and no data collection.
+- [2027 workforce planning brief](https://patricknilles.github.io/patricknilles/workforce-planning-2027.html): a practical framework drawing on Census, BLS and NIST research.
+- [Source code](docs/index.html).
 
 ---
 
