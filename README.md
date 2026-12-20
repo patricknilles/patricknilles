@@ -1,12 +1,12 @@
 # Patrick Nilles
 
-**Enterprise Growth Leader | Workforce Strategy | Strategic Partnerships | Practical AI Adoption**
+**Recruiting & Staffing Growth | Enterprise Business Development | Practical AI**
 
 ---
 
 ## About Me
 
-I am an experienced business development and enterprise growth professional specializing in workforce solutions, strategic partnerships, and practical AI adoption for organizations. My focus is on driving measurable revenue growth through data-informed strategies, cross-functional collaboration, and building lasting client relationships.
+I work at the intersection of recruiting, staffing, and enterprise business development. My background includes building client relationships, developing strategic partnerships, and leading the adoption of recruiting technology. I publish practical ways to evaluate staffing delivery and use AI while keeping recruiters accountable for candidate relationships and hiring recommendations.
 
 ## Areas of Focus
 
@@ -17,7 +17,8 @@ I am an experienced business development and enterprise growth professional spec
 
 ## Professional Links
 
-- **Website**: https://patricknillescom.wordpress.com/
+- [Professional background and selected work](https://patricknillescom.wordpress.com/about/)
+- [Recruiting and staffing resource hub](https://patricknilles.github.io/patricknilles/)
 - **LinkedIn**: https://www.linkedin.com/in/patricknilles/
 - **Medium**: https://medium.com/@patricknilles
 - **YouTube**: https://www.youtube.com/@patrick-nilles
@@ -26,7 +27,7 @@ I am an experienced business development and enterprise growth professional spec
 
 ## Selected Writing
 
-Articles and insights on enterprise growth, workforce strategy, AI adoption, and strategic partnerships are published on [Medium](https://medium.com/@patricknilles) and [WordPress](https://patricknillescom.wordpress.com/).
+I write about staffing growth, workforce decisions, practical AI and strategic partnerships on [Medium](https://medium.com/@patricknilles) and [WordPress](https://patricknillescom.wordpress.com/).
 
 - [How to build strategic partnerships that actually generate revenue](https://patricknillescom.wordpress.com/2026/11/25/strategic-partnerships-that-generate-revenue/)
 - [A better way to evaluate enterprise sales forecasts](https://patricknillescom.wordpress.com/2026/11/25/enterprise-sales-forecast-evidence/)
