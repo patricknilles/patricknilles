@@ -33,6 +33,10 @@ I write about staffing growth, workforce decisions, practical AI and strategic p
 - [A better way to evaluate enterprise sales forecasts](https://patricknillescom.wordpress.com/2026/11/25/enterprise-sales-forecast-evidence/)
 - [AI agents and enterprise access](https://patricknillescom.wordpress.com/2026/11/25/ai-agent-identity-enterprise-access/)
 
+## Signal Workforce
+
+I built [Signal Workforce's source-backed API directory](https://signal-workforce.goofybrine64.chatgpt.site/data-services?utm_source=github&utm_medium=referral) for developers and agents that need grant opportunities, SEC company data, current employer job postings, domain records and x402 payment preflight. Free previews and documented request formats make it easier to evaluate a service before paying for usage.
+
 ## Open resource project
 
 - [Interactive workforce investment calculator](https://patricknilles.github.io/patricknilles/#calculator): a transparent scenario model with adjustable hiring assumptions and no data collection.
