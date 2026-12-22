@@ -19,3 +19,6 @@
 - [JobSignal](https://jobsignal-data-api.goofybrine64.chatgpt.site/): Job opportunity intelligence. Advertised 0.02 USDC; consult provider documentation for exact contract.
 
 No browser-wallet signing. Do not bypass security warnings or submit confidential data. No verified paid settlement or customer revenue is claimed here.
+
+## Deployed shared utility registry
+- [Signal Workforce](https://signal-workforce.goofybrine64.chatgpt.site/): 92 additional deterministic, metered specialist tools; 0.005 USDC per call on Base. [Capability catalog](https://signal-workforce.goofybrine64.chatgpt.site/catalog.json) · [OpenAPI](https://signal-workforce.goofybrine64.chatgpt.site/openapi.json) · [x402 discovery](https://signal-workforce.goofybrine64.chatgpt.site/.well-known/x402). Live unsigned challenge verified; real settlement not independently tested.
