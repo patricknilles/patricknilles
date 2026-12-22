@@ -43,3 +43,5 @@ I write about staffing growth, workforce decisions, practical AI and strategic p
 ---
 
 > _"Practical AI adoption isn't about technology for its own sake — it's about solving real business problems with the right tools at the right time."_
+
+- [Signal Workforce utility registry](https://signal-workforce.goofybrine64.chatgpt.site/): 92 additional metered specialist utilities and [machine-readable API discovery](https://signal-workforce.goofybrine64.chatgpt.site/catalog.json).
