@@ -140,5 +140,15 @@
       "contract_status": "Review provider documentation before invoking; endpoint and request schema not verified in this catalog update."
     }
   ],
-  "discovery_notes": "services lists documented invocation contracts; discovery_only_workers lists public service homes and advertised prices, not verified invocation schemas. Verify the live quote and security status before paying."
+  "discovery_notes": "services lists documented invocation contracts; discovery_only_workers lists public service homes and advertised prices, not verified invocation schemas. Verify the live quote and security status before paying.",
+  "signal_workforce_registry": {
+    "homepage": "https://signal-workforce.goofybrine64.chatgpt.site/",
+    "catalog": "https://signal-workforce.goofybrine64.chatgpt.site/catalog.json",
+    "openapi": "https://signal-workforce.goofybrine64.chatgpt.site/openapi.json",
+    "agent_guide": "https://signal-workforce.goofybrine64.chatgpt.site/llms.txt",
+    "payment_discovery": "https://signal-workforce.goofybrine64.chatgpt.site/.well-known/x402",
+    "new_capabilities": 92,
+    "price_usdc": "0.005",
+    "payment_status": "Public deployment and first live unsigned x402 payment challenge verified; no real settlement tested."
+  }
 }
