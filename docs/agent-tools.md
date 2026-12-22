@@ -2,6 +2,8 @@
 
 No signup, no API key. Each tool offers a free example. Paid calls use x402 v2 USDC on Base. See [the catalog](https://patricknilles.github.io/patricknilles/agent-tools.html).
 
+> **Security update: ProofRelay's wallet-domain classification is under review. Browser wallet signing has been removed across the three utilities. Do not bypass wallet or operator security warnings. Wait for clearance before initiating paid ProofRelay requests.**
+
 ## ProofRelay
 
 Find exact quotations in public sources and return evidence metadata and source fingerprints. Not factual-truth verification.
