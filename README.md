@@ -49,3 +49,6 @@ I built [Signal Workforce's source-backed API directory](https://signal-workforc
 > _"Practical AI adoption isn't about technology for its own sake — it's about solving real business problems with the right tools at the right time."_
 
 - [Signal Workforce utility registry](https://signal-workforce.goofybrine64.chatgpt.site/?utm_source=github&utm_medium=referral): 92 deterministic tools for AI agents and humans. Free worked examples, $4.99 for 100 card-funded credits, or $0.005 USDC per supported x402 request. [API catalog](https://signal-workforce.goofybrine64.chatgpt.site/catalog.json) · [Practical guides](https://signal-workforce.goofybrine64.chatgpt.site/guides) · [Card access](https://signal-workforce.goofybrine64.chatgpt.site/credits?utm_source=github&utm_medium=referral).
+
+
+**Integration starter kit:** [n8n workflows and Python client](docs/signal-integrations/README.md) for free source-data previews and prepaid registry calls.
