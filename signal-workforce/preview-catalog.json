@@ -1,0 +1,1368 @@
+{
+  "name": "Signal Workforce 92 utility previews",
+  "status": "source-only; not deployed; payment unavailable",
+  "tools": [
+    {
+      "id": "gross-margin",
+      "name": "Gross margin",
+      "description": "Calculate gross profit as a percentage of revenue.",
+      "category": "Business economics",
+      "relative_preview_path": "/api/preview/gross-margin",
+      "relative_landing_path": "/tools/gross-margin",
+      "example_request": {
+        "revenue": 100,
+        "cost": 60
+      },
+      "expected_response": 40
+    },
+    {
+      "id": "markup",
+      "name": "Markup",
+      "description": "Calculate markup over cost.",
+      "category": "Business economics",
+      "relative_preview_path": "/api/preview/markup",
+      "relative_landing_path": "/tools/markup",
+      "example_request": {
+        "price": 150,
+        "cost": 100
+      },
+      "expected_response": 50
+    },
+    {
+      "id": "break-even",
+      "name": "Break-even units",
+      "description": "Estimate whole units needed to cover fixed costs.",
+      "category": "Business economics",
+      "relative_preview_path": "/api/preview/break-even",
+      "relative_landing_path": "/tools/break-even",
+      "example_request": {
+        "fixed_cost": 100,
+        "price": 15,
+        "unit_cost": 5
+      },
+      "expected_response": 10
+    },
+    {
+      "id": "gross-profit",
+      "name": "Gross profit",
+      "description": "Calculate revenue less direct cost.",
+      "category": "Business economics",
+      "relative_preview_path": "/api/preview/gross-profit",
+      "relative_landing_path": "/tools/gross-profit",
+      "example_request": {
+        "revenue": 100,
+        "cost": 60
+      },
+      "expected_response": 40
+    },
+    {
+      "id": "net-profit-margin",
+      "name": "Net profit margin",
+      "description": "Calculate net income as a percentage of revenue.",
+      "category": "Business economics",
+      "relative_preview_path": "/api/preview/net-profit-margin",
+      "relative_landing_path": "/tools/net-profit-margin",
+      "example_request": {
+        "net_income": 15,
+        "revenue": 100
+      },
+      "expected_response": 15
+    },
+    {
+      "id": "contribution-margin",
+      "name": "Contribution margin",
+      "description": "Measure unit contribution as percentage of price.",
+      "category": "Business economics",
+      "relative_preview_path": "/api/preview/contribution-margin",
+      "relative_landing_path": "/tools/contribution-margin",
+      "example_request": {
+        "price": 20,
+        "variable_cost": 12
+      },
+      "expected_response": 40
+    },
+    {
+      "id": "target-price",
+      "name": "Target margin price",
+      "description": "Set a price using cost and target margin.",
+      "category": "Business economics",
+      "relative_preview_path": "/api/preview/target-price",
+      "relative_landing_path": "/tools/target-price",
+      "example_request": {
+        "cost": 60,
+        "margin_percent": 40
+      },
+      "expected_response": 100
+    },
+    {
+      "id": "discount-price",
+      "name": "Discount price",
+      "description": "Calculate final price after a percentage discount.",
+      "category": "Business economics",
+      "relative_preview_path": "/api/preview/discount-price",
+      "relative_landing_path": "/tools/discount-price",
+      "example_request": {
+        "price": 100,
+        "discount_percent": 20
+      },
+      "expected_response": 80
+    },
+    {
+      "id": "discount-percent",
+      "name": "Discount percentage",
+      "description": "Measure discount between list and sale prices.",
+      "category": "Business economics",
+      "relative_preview_path": "/api/preview/discount-percent",
+      "relative_landing_path": "/tools/discount-percent",
+      "example_request": {
+        "list_price": 100,
+        "sale_price": 80
+      },
+      "expected_response": 20
+    },
+    {
+      "id": "revenue-growth",
+      "name": "Revenue growth",
+      "description": "Compute percentage change from earlier revenue.",
+      "category": "Business economics",
+      "relative_preview_path": "/api/preview/revenue-growth",
+      "relative_landing_path": "/tools/revenue-growth",
+      "example_request": {
+        "previous": 100,
+        "current": 120
+      },
+      "expected_response": 20
+    },
+    {
+      "id": "annualized-recurring-revenue",
+      "name": "Annual recurring revenue",
+      "description": "Annualize monthly recurring revenue.",
+      "category": "Business economics",
+      "relative_preview_path": "/api/preview/annualized-recurring-revenue",
+      "relative_landing_path": "/tools/annualized-recurring-revenue",
+      "example_request": {
+        "mrr": 1000
+      },
+      "expected_response": 12000
+    },
+    {
+      "id": "monthly-recurring-revenue",
+      "name": "Monthly recurring revenue",
+      "description": "Calculate recurring monthly revenue from customers and average rate.",
+      "category": "Business economics",
+      "relative_preview_path": "/api/preview/monthly-recurring-revenue",
+      "relative_landing_path": "/tools/monthly-recurring-revenue",
+      "example_request": {
+        "customers": 20,
+        "monthly_rate": 50
+      },
+      "expected_response": 1000
+    },
+    {
+      "id": "cash-runway",
+      "name": "Cash runway",
+      "description": "Estimate months until cash is exhausted at stated burn.",
+      "category": "Business economics",
+      "relative_preview_path": "/api/preview/cash-runway",
+      "relative_landing_path": "/tools/cash-runway",
+      "example_request": {
+        "cash": 10000,
+        "monthly_burn": 2000
+      },
+      "expected_response": 5
+    },
+    {
+      "id": "operating-expense-ratio",
+      "name": "Operating expense ratio",
+      "description": "Measure operating expenses relative to revenue.",
+      "category": "Business economics",
+      "relative_preview_path": "/api/preview/operating-expense-ratio",
+      "relative_landing_path": "/tools/operating-expense-ratio",
+      "example_request": {
+        "opex": 20,
+        "revenue": 100
+      },
+      "expected_response": 20
+    },
+    {
+      "id": "inventory-turnover",
+      "name": "Inventory turnover",
+      "description": "Calculate inventory turns from cost of goods and average inventory.",
+      "category": "Business economics",
+      "relative_preview_path": "/api/preview/inventory-turnover",
+      "relative_landing_path": "/tools/inventory-turnover",
+      "example_request": {
+        "cost_of_goods": 1000,
+        "average_inventory": 250
+      },
+      "expected_response": 4
+    },
+    {
+      "id": "days-in-inventory",
+      "name": "Days in inventory",
+      "description": "Estimate stock duration over a specified period.",
+      "category": "Business economics",
+      "relative_preview_path": "/api/preview/days-in-inventory",
+      "relative_landing_path": "/tools/days-in-inventory",
+      "example_request": {
+        "period_days": 365,
+        "turnover": 5
+      },
+      "expected_response": 73
+    },
+    {
+      "id": "working-capital",
+      "name": "Working capital",
+      "description": "Calculate current assets less current liabilities.",
+      "category": "Business economics",
+      "relative_preview_path": "/api/preview/working-capital",
+      "relative_landing_path": "/tools/working-capital",
+      "example_request": {
+        "assets": 1000,
+        "liabilities": 700
+      },
+      "expected_response": 300
+    },
+    {
+      "id": "current-ratio",
+      "name": "Current ratio",
+      "description": "Assess short-term balance sheet coverage from supplied values.",
+      "category": "Business economics",
+      "relative_preview_path": "/api/preview/current-ratio",
+      "relative_landing_path": "/tools/current-ratio",
+      "example_request": {
+        "assets": 1000,
+        "liabilities": 500
+      },
+      "expected_response": 2
+    },
+    {
+      "id": "sales-tax",
+      "name": "Sales tax arithmetic",
+      "description": "Apply a user-supplied tax rate; does not determine jurisdictional rates.",
+      "category": "Business economics",
+      "relative_preview_path": "/api/preview/sales-tax",
+      "relative_landing_path": "/tools/sales-tax",
+      "example_request": {
+        "price": 100,
+        "tax_percent": 8
+      },
+      "expected_response": 108
+    },
+    {
+      "id": "compound-growth",
+      "name": "Compound growth scenario",
+      "description": "Compound a supplied rate for a stated number of periods; not a forecast.",
+      "category": "Business economics",
+      "relative_preview_path": "/api/preview/compound-growth",
+      "relative_landing_path": "/tools/compound-growth",
+      "example_request": {
+        "principal": 100,
+        "rate_percent": 10,
+        "periods": 2
+      },
+      "expected_response": 121
+    },
+    {
+      "id": "customer-acquisition-cost",
+      "name": "Customer acquisition cost",
+      "description": "Calculate acquisition spend per acquired customer.",
+      "category": "Sales and marketing",
+      "relative_preview_path": "/api/preview/customer-acquisition-cost",
+      "relative_landing_path": "/tools/customer-acquisition-cost",
+      "example_request": {
+        "spend": 100,
+        "customers": 5
+      },
+      "expected_response": 20
+    },
+    {
+      "id": "return-on-ad-spend",
+      "name": "Return on ad spend",
+      "description": "Calculate attributed revenue divided by advertising spend.",
+      "category": "Sales and marketing",
+      "relative_preview_path": "/api/preview/return-on-ad-spend",
+      "relative_landing_path": "/tools/return-on-ad-spend",
+      "example_request": {
+        "revenue": 300,
+        "spend": 100
+      },
+      "expected_response": 3
+    },
+    {
+      "id": "conversion-rate",
+      "name": "Conversion rate",
+      "description": "Calculate conversions as percent of visitors.",
+      "category": "Sales and marketing",
+      "relative_preview_path": "/api/preview/conversion-rate",
+      "relative_landing_path": "/tools/conversion-rate",
+      "example_request": {
+        "conversions": 5,
+        "visits": 100
+      },
+      "expected_response": 5
+    },
+    {
+      "id": "cost-per-lead",
+      "name": "Cost per lead",
+      "description": "Calculate marketing spend per lead.",
+      "category": "Sales and marketing",
+      "relative_preview_path": "/api/preview/cost-per-lead",
+      "relative_landing_path": "/tools/cost-per-lead",
+      "example_request": {
+        "spend": 100,
+        "leads": 10
+      },
+      "expected_response": 10
+    },
+    {
+      "id": "cost-per-click",
+      "name": "Cost per click",
+      "description": "Calculate advertising spend per click.",
+      "category": "Sales and marketing",
+      "relative_preview_path": "/api/preview/cost-per-click",
+      "relative_landing_path": "/tools/cost-per-click",
+      "example_request": {
+        "spend": 100,
+        "clicks": 200
+      },
+      "expected_response": 0.5
+    },
+    {
+      "id": "cost-per-thousand",
+      "name": "Cost per thousand impressions",
+      "description": "Calculate advertising CPM.",
+      "category": "Sales and marketing",
+      "relative_preview_path": "/api/preview/cost-per-thousand",
+      "relative_landing_path": "/tools/cost-per-thousand",
+      "example_request": {
+        "spend": 100,
+        "impressions": 50000
+      },
+      "expected_response": 2
+    },
+    {
+      "id": "click-through-rate",
+      "name": "Click-through rate",
+      "description": "Calculate clicks as percentage of impressions.",
+      "category": "Sales and marketing",
+      "relative_preview_path": "/api/preview/click-through-rate",
+      "relative_landing_path": "/tools/click-through-rate",
+      "example_request": {
+        "clicks": 50,
+        "impressions": 1000
+      },
+      "expected_response": 5
+    },
+    {
+      "id": "commission",
+      "name": "Commission calculator",
+      "description": "Apply a supplied commission percentage to revenue.",
+      "category": "Sales and marketing",
+      "relative_preview_path": "/api/preview/commission",
+      "relative_landing_path": "/tools/commission",
+      "example_request": {
+        "revenue": 1000,
+        "rate_percent": 10
+      },
+      "expected_response": 100
+    },
+    {
+      "id": "pipeline-weighted",
+      "name": "Weighted sales pipeline",
+      "description": "Calculate probability-weighted pipeline value from supplied opportunities.",
+      "category": "Sales and marketing",
+      "relative_preview_path": "/api/preview/pipeline-weighted",
+      "relative_landing_path": "/tools/pipeline-weighted",
+      "example_request": {
+        "values": [
+          100,
+          200
+        ],
+        "probabilities": [
+          50,
+          25
+        ]
+      },
+      "expected_response": 100
+    },
+    {
+      "id": "quota-attainment",
+      "name": "Quota attainment",
+      "description": "Measure achieved bookings versus quota.",
+      "category": "Sales and marketing",
+      "relative_preview_path": "/api/preview/quota-attainment",
+      "relative_landing_path": "/tools/quota-attainment",
+      "example_request": {
+        "bookings": 90,
+        "quota": 100
+      },
+      "expected_response": 90
+    },
+    {
+      "id": "pipeline-coverage",
+      "name": "Pipeline coverage",
+      "description": "Measure total pipeline relative to sales target.",
+      "category": "Sales and marketing",
+      "relative_preview_path": "/api/preview/pipeline-coverage",
+      "relative_landing_path": "/tools/pipeline-coverage",
+      "example_request": {
+        "pipeline": 300,
+        "target": 100
+      },
+      "expected_response": 3
+    },
+    {
+      "id": "average-order-value",
+      "name": "Average order value",
+      "description": "Calculate revenue per order.",
+      "category": "Sales and marketing",
+      "relative_preview_path": "/api/preview/average-order-value",
+      "relative_landing_path": "/tools/average-order-value",
+      "example_request": {
+        "revenue": 1000,
+        "orders": 20
+      },
+      "expected_response": 50
+    },
+    {
+      "id": "customer-churn",
+      "name": "Customer churn",
+      "description": "Calculate lost customers as percent of opening customer base.",
+      "category": "Sales and marketing",
+      "relative_preview_path": "/api/preview/customer-churn",
+      "relative_landing_path": "/tools/customer-churn",
+      "example_request": {
+        "lost": 5,
+        "opening": 100
+      },
+      "expected_response": 5
+    },
+    {
+      "id": "net-revenue-retention",
+      "name": "Net revenue retention",
+      "description": "Calculate retention including expansion, contraction and churn.",
+      "category": "Sales and marketing",
+      "relative_preview_path": "/api/preview/net-revenue-retention",
+      "relative_landing_path": "/tools/net-revenue-retention",
+      "example_request": {
+        "opening": 100,
+        "expansion": 20,
+        "contraction": 5,
+        "churn": 5
+      },
+      "expected_response": 110
+    },
+    {
+      "id": "gross-revenue-retention",
+      "name": "Gross revenue retention",
+      "description": "Calculate retention excluding expansion.",
+      "category": "Sales and marketing",
+      "relative_preview_path": "/api/preview/gross-revenue-retention",
+      "relative_landing_path": "/tools/gross-revenue-retention",
+      "example_request": {
+        "opening": 100,
+        "contraction": 5,
+        "churn": 5
+      },
+      "expected_response": 90
+    },
+    {
+      "id": "lead-velocity",
+      "name": "Lead growth rate",
+      "description": "Calculate period-over-period qualified lead growth.",
+      "category": "Sales and marketing",
+      "relative_preview_path": "/api/preview/lead-velocity",
+      "relative_landing_path": "/tools/lead-velocity",
+      "example_request": {
+        "previous": 100,
+        "current": 120
+      },
+      "expected_response": 20
+    },
+    {
+      "id": "win-rate",
+      "name": "Deal win rate",
+      "description": "Calculate wins as a percentage of decided deals.",
+      "category": "Sales and marketing",
+      "relative_preview_path": "/api/preview/win-rate",
+      "relative_landing_path": "/tools/win-rate",
+      "example_request": {
+        "won": 30,
+        "lost": 70
+      },
+      "expected_response": 30
+    },
+    {
+      "id": "sales-cycle-throughput",
+      "name": "Sales throughput",
+      "description": "Estimate monthly deals from pipeline count, win rate and cycle days.",
+      "category": "Sales and marketing",
+      "relative_preview_path": "/api/preview/sales-cycle-throughput",
+      "relative_landing_path": "/tools/sales-cycle-throughput",
+      "example_request": {
+        "opportunities": 100,
+        "win_percent": 20,
+        "cycle_days": 60
+      },
+      "expected_response": 10
+    },
+    {
+      "id": "utm-builder",
+      "name": "UTM campaign URL builder",
+      "description": "Build a campaign URL with URL-encoded source, medium and campaign values.",
+      "category": "Sales and marketing",
+      "relative_preview_path": "/api/preview/utm-builder",
+      "relative_landing_path": "/tools/utm-builder",
+      "example_request": {
+        "url": "https://example.com",
+        "source": "newsletter",
+        "medium": "email",
+        "campaign": "winter sale"
+      },
+      "expected_response": "https://example.com?utm_source=newsletter&utm_medium=email&utm_campaign=winter%20sale"
+    },
+    {
+      "id": "referral-rate",
+      "name": "Referral rate",
+      "description": "Calculate referrals as percentage of total customers.",
+      "category": "Sales and marketing",
+      "relative_preview_path": "/api/preview/referral-rate",
+      "relative_landing_path": "/tools/referral-rate",
+      "example_request": {
+        "referrals": 15,
+        "customers": 100
+      },
+      "expected_response": 15
+    },
+    {
+      "id": "recruiting-cost-per-hire",
+      "name": "Cost per hire",
+      "description": "Calculate recruiting spend per completed hire.",
+      "category": "People and operations",
+      "relative_preview_path": "/api/preview/recruiting-cost-per-hire",
+      "relative_landing_path": "/tools/recruiting-cost-per-hire",
+      "example_request": {
+        "cost": 1000,
+        "hires": 2
+      },
+      "expected_response": 500
+    },
+    {
+      "id": "vacancy-cost",
+      "name": "Vacancy cost",
+      "description": "Estimate vacancy impact using supplied days, roles and daily cost.",
+      "category": "People and operations",
+      "relative_preview_path": "/api/preview/vacancy-cost",
+      "relative_landing_path": "/tools/vacancy-cost",
+      "example_request": {
+        "roles": 3,
+        "days": 20,
+        "daily_cost": 100
+      },
+      "expected_response": 6000
+    },
+    {
+      "id": "staffing-bill-rate",
+      "name": "Staffing bill rate",
+      "description": "Calculate bill rate from pay rate, burden and target gross margin.",
+      "category": "People and operations",
+      "relative_preview_path": "/api/preview/staffing-bill-rate",
+      "relative_landing_path": "/tools/staffing-bill-rate",
+      "example_request": {
+        "pay": 20,
+        "burden_percent": 20,
+        "margin_percent": 25
+      },
+      "expected_response": 32
+    },
+    {
+      "id": "staffing-gross-profit",
+      "name": "Staffing gross profit",
+      "description": "Calculate staffing gross profit from bill rate, loaded cost and hours.",
+      "category": "People and operations",
+      "relative_preview_path": "/api/preview/staffing-gross-profit",
+      "relative_landing_path": "/tools/staffing-gross-profit",
+      "example_request": {
+        "bill_rate": 40,
+        "loaded_cost": 30,
+        "hours": 100
+      },
+      "expected_response": 1000
+    },
+    {
+      "id": "utilization",
+      "name": "Utilization rate",
+      "description": "Calculate billable hours as percentage of available hours.",
+      "category": "People and operations",
+      "relative_preview_path": "/api/preview/utilization",
+      "relative_landing_path": "/tools/utilization",
+      "example_request": {
+        "billable": 30,
+        "available": 40
+      },
+      "expected_response": 75
+    },
+    {
+      "id": "fte-required",
+      "name": "Required FTE",
+      "description": "Calculate fractional FTE from workload and per-FTE capacity.",
+      "category": "People and operations",
+      "relative_preview_path": "/api/preview/fte-required",
+      "relative_landing_path": "/tools/fte-required",
+      "example_request": {
+        "workload_hours": 200,
+        "fte_hours": 40
+      },
+      "expected_response": 5
+    },
+    {
+      "id": "overtime-cost",
+      "name": "Overtime expense scenario",
+      "description": "Calculate cost using supplied regular rate, overtime hours and multiplier; not a wage-law calculation.",
+      "category": "People and operations",
+      "relative_preview_path": "/api/preview/overtime-cost",
+      "relative_landing_path": "/tools/overtime-cost",
+      "example_request": {
+        "rate": 20,
+        "hours": 5,
+        "multiplier": 1.5
+      },
+      "expected_response": 150
+    },
+    {
+      "id": "offer-acceptance",
+      "name": "Offer acceptance rate",
+      "description": "Compute accepted offers divided by offers issued.",
+      "category": "People and operations",
+      "relative_preview_path": "/api/preview/offer-acceptance",
+      "relative_landing_path": "/tools/offer-acceptance",
+      "example_request": {
+        "accepted": 8,
+        "offers": 10
+      },
+      "expected_response": 80
+    },
+    {
+      "id": "employee-turnover",
+      "name": "Employee turnover rate",
+      "description": "Calculate departures relative to average headcount.",
+      "category": "People and operations",
+      "relative_preview_path": "/api/preview/employee-turnover",
+      "relative_landing_path": "/tools/employee-turnover",
+      "example_request": {
+        "departures": 5,
+        "average_headcount": 100
+      },
+      "expected_response": 5
+    },
+    {
+      "id": "recruiter-capacity",
+      "name": "Recruiter workload capacity",
+      "description": "Estimate recruiting requisition capacity from available hours.",
+      "category": "People and operations",
+      "relative_preview_path": "/api/preview/recruiter-capacity",
+      "relative_landing_path": "/tools/recruiter-capacity",
+      "example_request": {
+        "hours": 40,
+        "hours_per_requisition": 5
+      },
+      "expected_response": 8
+    },
+    {
+      "id": "project-variance",
+      "name": "Project budget variance",
+      "description": "Calculate actual cost minus budget.",
+      "category": "People and operations",
+      "relative_preview_path": "/api/preview/project-variance",
+      "relative_landing_path": "/tools/project-variance",
+      "example_request": {
+        "actual": 110,
+        "budget": 100
+      },
+      "expected_response": 10
+    },
+    {
+      "id": "throughput",
+      "name": "Process throughput",
+      "description": "Calculate completed items per unit of time.",
+      "category": "People and operations",
+      "relative_preview_path": "/api/preview/throughput",
+      "relative_landing_path": "/tools/throughput",
+      "example_request": {
+        "completed": 80,
+        "elapsed": 4
+      },
+      "expected_response": 20
+    },
+    {
+      "id": "lead-time",
+      "name": "Average lead time",
+      "description": "Calculate mean lead time from completed work durations.",
+      "category": "People and operations",
+      "relative_preview_path": "/api/preview/lead-time",
+      "relative_landing_path": "/tools/lead-time",
+      "example_request": {
+        "durations": [
+          2,
+          4,
+          6
+        ]
+      },
+      "expected_response": 4
+    },
+    {
+      "id": "quality-yield",
+      "name": "First-pass yield",
+      "description": "Calculate accepted first-pass units relative to attempted units.",
+      "category": "People and operations",
+      "relative_preview_path": "/api/preview/quality-yield",
+      "relative_landing_path": "/tools/quality-yield",
+      "example_request": {
+        "accepted": 95,
+        "attempted": 100
+      },
+      "expected_response": 95
+    },
+    {
+      "id": "reorder-point",
+      "name": "Inventory reorder point",
+      "description": "Calculate expected lead-time demand plus safety stock.",
+      "category": "People and operations",
+      "relative_preview_path": "/api/preview/reorder-point",
+      "relative_landing_path": "/tools/reorder-point",
+      "example_request": {
+        "daily_demand": 10,
+        "lead_days": 5,
+        "safety_stock": 20
+      },
+      "expected_response": 70
+    },
+    {
+      "id": "mean",
+      "name": "Arithmetic mean",
+      "description": "Compute mean of a numeric series.",
+      "category": "Statistics and planning",
+      "relative_preview_path": "/api/preview/mean",
+      "relative_landing_path": "/tools/mean",
+      "example_request": {
+        "values": [
+          1,
+          2,
+          3
+        ]
+      },
+      "expected_response": 2
+    },
+    {
+      "id": "median",
+      "name": "Median",
+      "description": "Compute median of a numeric series.",
+      "category": "Statistics and planning",
+      "relative_preview_path": "/api/preview/median",
+      "relative_landing_path": "/tools/median",
+      "example_request": {
+        "values": [
+          1,
+          5,
+          3,
+          7
+        ]
+      },
+      "expected_response": 4
+    },
+    {
+      "id": "population-standard-deviation",
+      "name": "Population standard deviation",
+      "description": "Compute population standard deviation.",
+      "category": "Statistics and planning",
+      "relative_preview_path": "/api/preview/population-standard-deviation",
+      "relative_landing_path": "/tools/population-standard-deviation",
+      "example_request": {
+        "values": [
+          2,
+          2,
+          4,
+          4
+        ]
+      },
+      "expected_response": 1
+    },
+    {
+      "id": "sample-standard-deviation",
+      "name": "Sample standard deviation",
+      "description": "Compute sample standard deviation with n−1 divisor.",
+      "category": "Statistics and planning",
+      "relative_preview_path": "/api/preview/sample-standard-deviation",
+      "relative_landing_path": "/tools/sample-standard-deviation",
+      "example_request": {
+        "values": [
+          1,
+          2,
+          3
+        ]
+      },
+      "expected_response": 1
+    },
+    {
+      "id": "percentile",
+      "name": "Linear percentile",
+      "description": "Compute interpolated percentile using inclusive endpoints.",
+      "category": "Statistics and planning",
+      "relative_preview_path": "/api/preview/percentile",
+      "relative_landing_path": "/tools/percentile",
+      "example_request": {
+        "values": [
+          0,
+          10,
+          20,
+          30
+        ],
+        "percent": 50
+      },
+      "expected_response": 15
+    },
+    {
+      "id": "weighted-average",
+      "name": "Weighted average",
+      "description": "Calculate weighted numeric mean.",
+      "category": "Statistics and planning",
+      "relative_preview_path": "/api/preview/weighted-average",
+      "relative_landing_path": "/tools/weighted-average",
+      "example_request": {
+        "values": [
+          10,
+          20
+        ],
+        "weights": [
+          1,
+          3
+        ]
+      },
+      "expected_response": 17.5
+    },
+    {
+      "id": "moving-average",
+      "name": "Moving average",
+      "description": "Calculate trailing simple moving averages.",
+      "category": "Statistics and planning",
+      "relative_preview_path": "/api/preview/moving-average",
+      "relative_landing_path": "/tools/moving-average",
+      "example_request": {
+        "values": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "window": 2
+      },
+      "expected_response": [
+        1.5,
+        2.5,
+        3.5
+      ]
+    },
+    {
+      "id": "min-max-normalize",
+      "name": "Min-max normalization",
+      "description": "Scale numbers to the interval 0–1.",
+      "category": "Statistics and planning",
+      "relative_preview_path": "/api/preview/min-max-normalize",
+      "relative_landing_path": "/tools/min-max-normalize",
+      "example_request": {
+        "values": [
+          2,
+          4,
+          6
+        ]
+      },
+      "expected_response": [
+        0,
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "pearson-correlation",
+      "name": "Pearson correlation",
+      "description": "Compute linear correlation of paired numeric series; not causation.",
+      "category": "Statistics and planning",
+      "relative_preview_path": "/api/preview/pearson-correlation",
+      "relative_landing_path": "/tools/pearson-correlation",
+      "example_request": {
+        "x": [
+          1,
+          2,
+          3
+        ],
+        "y": [
+          3,
+          2,
+          1
+        ]
+      },
+      "expected_response": -1
+    },
+    {
+      "id": "percent-change",
+      "name": "Percentage change",
+      "description": "Calculate signed change relative to a nonzero baseline.",
+      "category": "Statistics and planning",
+      "relative_preview_path": "/api/preview/percent-change",
+      "relative_landing_path": "/tools/percent-change",
+      "example_request": {
+        "baseline": 80,
+        "current": 100
+      },
+      "expected_response": 25
+    },
+    {
+      "id": "json-validate",
+      "name": "JSON validator",
+      "description": "Validate JSON syntax and return parsed value.",
+      "category": "Data engineering",
+      "relative_preview_path": "/api/preview/json-validate",
+      "relative_landing_path": "/tools/json-validate",
+      "example_request": {
+        "text": "{\"x\":1}"
+      },
+      "expected_response": {
+        "valid": true,
+        "value": {
+          "x": 1
+        }
+      }
+    },
+    {
+      "id": "json-format",
+      "name": "JSON formatter",
+      "description": "Pretty-print valid JSON.",
+      "category": "Data engineering",
+      "relative_preview_path": "/api/preview/json-format",
+      "relative_landing_path": "/tools/json-format",
+      "example_request": {
+        "text": "{\"x\":1}"
+      },
+      "expected_response": "{\n  \"x\": 1\n}"
+    },
+    {
+      "id": "json-minify",
+      "name": "JSON minifier",
+      "description": "Remove unnecessary JSON whitespace without changing parsed values.",
+      "category": "Data engineering",
+      "relative_preview_path": "/api/preview/json-minify",
+      "relative_landing_path": "/tools/json-minify",
+      "example_request": {
+        "text": "{ \"x\": 1 }"
+      },
+      "expected_response": "{\"x\":1}"
+    },
+    {
+      "id": "json-key-list",
+      "name": "JSON object keys",
+      "description": "List top-level keys in a JSON object.",
+      "category": "Data engineering",
+      "relative_preview_path": "/api/preview/json-key-list",
+      "relative_landing_path": "/tools/json-key-list",
+      "example_request": {
+        "text": "{\"a\":1,\"b\":2}"
+      },
+      "expected_response": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "id": "json-field-extract",
+      "name": "JSON field extraction",
+      "description": "Extract an explicit path of own properties from JSON.",
+      "category": "Data engineering",
+      "relative_preview_path": "/api/preview/json-field-extract",
+      "relative_landing_path": "/tools/json-field-extract",
+      "example_request": {
+        "text": "{\"a\":{\"b\":3}}",
+        "path": [
+          "a",
+          "b"
+        ]
+      },
+      "expected_response": 3
+    },
+    {
+      "id": "json-deduplicate",
+      "name": "JSON record deduplication",
+      "description": "Remove duplicate scalar array values preserving first occurrence.",
+      "category": "Data engineering",
+      "relative_preview_path": "/api/preview/json-deduplicate",
+      "relative_landing_path": "/tools/json-deduplicate",
+      "example_request": {
+        "values": [
+          "a",
+          "b",
+          "a"
+        ]
+      },
+      "expected_response": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "id": "json-array-sort",
+      "name": "Numeric array sorter",
+      "description": "Sort numeric values in ascending order.",
+      "category": "Data engineering",
+      "relative_preview_path": "/api/preview/json-array-sort",
+      "relative_landing_path": "/tools/json-array-sort",
+      "example_request": {
+        "values": [
+          3,
+          1,
+          2
+        ]
+      },
+      "expected_response": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "json-array-difference",
+      "name": "Array difference",
+      "description": "Return scalar values in the first array absent from the second.",
+      "category": "Data engineering",
+      "relative_preview_path": "/api/preview/json-array-difference",
+      "relative_landing_path": "/tools/json-array-difference",
+      "example_request": {
+        "first": [
+          1,
+          2,
+          3
+        ],
+        "second": [
+          2,
+          4
+        ]
+      },
+      "expected_response": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "json-array-intersection",
+      "name": "Array intersection",
+      "description": "Find unique scalar values common to two arrays.",
+      "category": "Data engineering",
+      "relative_preview_path": "/api/preview/json-array-intersection",
+      "relative_landing_path": "/tools/json-array-intersection",
+      "example_request": {
+        "first": [
+          1,
+          2,
+          2,
+          3
+        ],
+        "second": [
+          2,
+          4
+        ]
+      },
+      "expected_response": [
+        2
+      ]
+    },
+    {
+      "id": "json-frequency",
+      "name": "Value frequency",
+      "description": "Count occurrences of string values safely.",
+      "category": "Data engineering",
+      "relative_preview_path": "/api/preview/json-frequency",
+      "relative_landing_path": "/tools/json-frequency",
+      "example_request": {
+        "values": [
+          "a",
+          "b",
+          "a"
+        ]
+      },
+      "expected_response": [
+        [
+          "a",
+          2
+        ],
+        [
+          "b",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "csv-safe-export",
+      "name": "Spreadsheet-safe CSV export",
+      "description": "Export records with explicit columns, quoting and spreadsheet formula neutralization.",
+      "category": "Data engineering",
+      "relative_preview_path": "/api/preview/csv-safe-export",
+      "relative_landing_path": "/tools/csv-safe-export",
+      "example_request": {
+        "columns": [
+          "name",
+          "value"
+        ],
+        "rows": [
+          {
+            "name": "A,B",
+            "value": 2
+          }
+        ]
+      },
+      "expected_response": "name,value\n\"A,B\",2"
+    },
+    {
+      "id": "json-record-project",
+      "name": "Record column projection",
+      "description": "Select named columns from records.",
+      "category": "Data engineering",
+      "relative_preview_path": "/api/preview/json-record-project",
+      "relative_landing_path": "/tools/json-record-project",
+      "example_request": {
+        "columns": [
+          "a"
+        ],
+        "rows": [
+          {
+            "a": 1,
+            "b": 2
+          }
+        ]
+      },
+      "expected_response": [
+        {
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "json-record-filter",
+      "name": "Record equality filter",
+      "description": "Filter records by exact scalar field equality.",
+      "category": "Data engineering",
+      "relative_preview_path": "/api/preview/json-record-filter",
+      "relative_landing_path": "/tools/json-record-filter",
+      "example_request": {
+        "rows": [
+          {
+            "a": 1
+          },
+          {
+            "a": 2
+          }
+        ],
+        "field": "a",
+        "value": 2
+      },
+      "expected_response": [
+        {
+          "a": 2
+        }
+      ]
+    },
+    {
+      "id": "json-record-group-count",
+      "name": "Record group counts",
+      "description": "Count records by a string field.",
+      "category": "Data engineering",
+      "relative_preview_path": "/api/preview/json-record-group-count",
+      "relative_landing_path": "/tools/json-record-group-count",
+      "example_request": {
+        "rows": [
+          {
+            "x": "A"
+          },
+          {
+            "x": "B"
+          },
+          {
+            "x": "A"
+          }
+        ],
+        "field": "x"
+      },
+      "expected_response": [
+        [
+          "A",
+          2
+        ],
+        [
+          "B",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "csv-column-line",
+      "name": "CSV row encoding",
+      "description": "Encode one row for CSV with formula neutralization.",
+      "category": "Data engineering",
+      "relative_preview_path": "/api/preview/csv-column-line",
+      "relative_landing_path": "/tools/csv-column-line",
+      "example_request": {
+        "values": [
+          "a,b",
+          "x"
+        ]
+      },
+      "expected_response": "\"a,b\",x"
+    },
+    {
+      "id": "word-count",
+      "name": "Word count",
+      "description": "Count whitespace-separated words.",
+      "category": "Text and web utilities",
+      "relative_preview_path": "/api/preview/word-count",
+      "relative_landing_path": "/tools/word-count",
+      "example_request": {
+        "text": "one two three"
+      },
+      "expected_response": 3
+    },
+    {
+      "id": "character-count",
+      "name": "Unicode character count",
+      "description": "Count Unicode code points, including whitespace.",
+      "category": "Text and web utilities",
+      "relative_preview_path": "/api/preview/character-count",
+      "relative_landing_path": "/tools/character-count",
+      "example_request": {
+        "text": "a😀"
+      },
+      "expected_response": 2
+    },
+    {
+      "id": "line-count",
+      "name": "Line count",
+      "description": "Count text lines across common newline conventions.",
+      "category": "Text and web utilities",
+      "relative_preview_path": "/api/preview/line-count",
+      "relative_landing_path": "/tools/line-count",
+      "example_request": {
+        "text": "a\r\nb\nc"
+      },
+      "expected_response": 3
+    },
+    {
+      "id": "reading-time",
+      "name": "Reading time estimate",
+      "description": "Estimate minutes at a supplied words-per-minute pace.",
+      "category": "Text and web utilities",
+      "relative_preview_path": "/api/preview/reading-time",
+      "relative_landing_path": "/tools/reading-time",
+      "example_request": {
+        "text": "one two three four",
+        "words_per_minute": 200
+      },
+      "expected_response": 0.02
+    },
+    {
+      "id": "whitespace-normalize",
+      "name": "Whitespace normalization",
+      "description": "Collapse whitespace and trim text.",
+      "category": "Text and web utilities",
+      "relative_preview_path": "/api/preview/whitespace-normalize",
+      "relative_landing_path": "/tools/whitespace-normalize",
+      "example_request": {
+        "text": "  Hello \n world  "
+      },
+      "expected_response": "Hello world"
+    },
+    {
+      "id": "slug-generator",
+      "name": "URL slug generator",
+      "description": "Convert Latin-script headings into URL-safe slugs.",
+      "category": "Text and web utilities",
+      "relative_preview_path": "/api/preview/slug-generator",
+      "relative_landing_path": "/tools/slug-generator",
+      "example_request": {
+        "text": "Hello, World!"
+      },
+      "expected_response": "hello-world"
+    },
+    {
+      "id": "url-encode",
+      "name": "URL component encoder",
+      "description": "Percent-encode a URL component.",
+      "category": "Text and web utilities",
+      "relative_preview_path": "/api/preview/url-encode",
+      "relative_landing_path": "/tools/url-encode",
+      "example_request": {
+        "text": "a b&c"
+      },
+      "expected_response": "a%20b%26c"
+    },
+    {
+      "id": "url-decode",
+      "name": "URL component decoder",
+      "description": "Decode percent-encoded URL component.",
+      "category": "Text and web utilities",
+      "relative_preview_path": "/api/preview/url-decode",
+      "relative_landing_path": "/tools/url-decode",
+      "example_request": {
+        "text": "a%20b"
+      },
+      "expected_response": "a b"
+    },
+    {
+      "id": "html-escape",
+      "name": "HTML entity escaper",
+      "description": "Escape text for HTML text contexts.",
+      "category": "Text and web utilities",
+      "relative_preview_path": "/api/preview/html-escape",
+      "relative_landing_path": "/tools/html-escape",
+      "example_request": {
+        "text": "<b>&"
+      },
+      "expected_response": "&lt;b&gt;&amp;"
+    },
+    {
+      "id": "duplicate-lines",
+      "name": "Duplicate line removal",
+      "description": "Remove exact repeated lines, preserving original sequence.",
+      "category": "Text and web utilities",
+      "relative_preview_path": "/api/preview/duplicate-lines",
+      "relative_landing_path": "/tools/duplicate-lines",
+      "example_request": {
+        "text": "a\nb\na"
+      },
+      "expected_response": "a\nb"
+    },
+    {
+      "id": "keyword-density",
+      "name": "Literal keyword frequency",
+      "description": "Measure exact case-insensitive single-word frequency in text.",
+      "category": "Text and web utilities",
+      "relative_preview_path": "/api/preview/keyword-density",
+      "relative_landing_path": "/tools/keyword-density",
+      "example_request": {
+        "text": "cat dog Cat",
+        "keyword": "cat"
+      },
+      "expected_response": 66.66666666666667
+    },
+    {
+      "id": "literal-replace",
+      "name": "Literal text replacement",
+      "description": "Replace all literal occurrences without regex evaluation.",
+      "category": "Text and web utilities",
+      "relative_preview_path": "/api/preview/literal-replace",
+      "relative_landing_path": "/tools/literal-replace",
+      "example_request": {
+        "text": "a b a",
+        "find": "a",
+        "replacement": "x"
+      },
+      "expected_response": "x b x"
+    }
+  ]
+}
