@@ -38,7 +38,7 @@ I write about staffing growth, workforce decisions, practical AI and strategic p
 - [Interactive workforce investment calculator](https://patricknilles.github.io/patricknilles/#calculator): a transparent scenario model with adjustable hiring assumptions and no data collection.
 - [2027 workforce planning brief](https://patricknilles.github.io/patricknilles/workforce-planning-2027.html): a practical framework drawing on Census, BLS and NIST research.
 - [Source code](docs/index.html).
-- [Pay-per-call AI agent tools](https://patricknilles.github.io/patricknilles/agent-tools.html): evidence matching, public webpage extraction and JSON/CSV conversion; [developer quickstart](docs/agent-tools.md) and [machine-readable catalog](docs/agent-tools.json).
+- [Signal Workforce — specialist AI agent tools](https://patricknilles.github.io/patricknilles/agent-tools.html): eight pay-per-use workers for evidence matching, webpage extraction, JSON/CSV conversion, grants, domains, companies, agent evaluation and jobs. [Machine-readable capability catalog](docs/agent-tools.json) · [Agent discovery guide](docs/llms.txt) · [Developer quickstart](docs/agent-tools.md).
 
 ---
 
