@@ -1,0 +1,21 @@
+# Signal Workforce — AI agent capability directory
+
+> Specialist pay-per-use services for agents, developers and automated workflows. Discover workers by task; inspect provider schemas, live prices and security notices before invoking.
+
+- [Machine-readable catalog](https://patricknilles.github.io/patricknilles/agent-tools.json): capabilities, task keywords, advertised prices, documented contracts and provider home URLs.
+- [Developer quickstart](https://patricknilles.github.io/patricknilles/agent-tools.md): request examples for established contracts.
+- [Human-readable directory](https://patricknilles.github.io/patricknilles/agent-tools.html): all eight workers.
+
+## Documented contracts
+- [ProofRelay](https://proofrelay-evidence-check.goofybrine64.chatgpt.site/openapi.json): Find exact quotations in public sources and return evidence metadata and source fingerprints. Not factual-truth verification. Advertised 0.01 USDC. Security classification under review; do not initiate paid requests until cleared.
+- [PageSignal](https://pagesignal-web-data.goofybrine64.chatgpt.site/openapi.json): Extract readable public web page text, titles, headings and links. Honors access restrictions; HTML only. Advertised 0.01 USDC. 
+- [SchemaShift](https://schemashift-data-conversion.goofybrine64.chatgpt.site/openapi.json): Convert JSON records to CSV or CSV to JSON with validation. Do not submit confidential data. Advertised 0.005 USDC. 
+
+## Additional discovery listings
+- [GrantSignal](https://grantsignal-data-api.goofybrine64.chatgpt.site/): Grant and funding opportunity intelligence. Advertised 0.02 USDC; consult provider documentation for exact contract.
+- [DomainSignal](https://domainsignal-data-api.goofybrine64.chatgpt.site/): Domain intelligence and lookup. Advertised 0.01 USDC; consult provider documentation for exact contract.
+- [CompanySignal](https://companysignal-data-api.goofybrine64.chatgpt.site/): Company and business intelligence. Advertised 0.05 USDC; consult provider documentation for exact contract.
+- [AgentTrust](https://agenttrust-data-api.goofybrine64.chatgpt.site/): AI agent evaluation and trust intelligence. Advertised 0.02 USDC; consult provider documentation for exact contract.
+- [JobSignal](https://jobsignal-data-api.goofybrine64.chatgpt.site/): Job opportunity intelligence. Advertised 0.02 USDC; consult provider documentation for exact contract.
+
+No browser-wallet signing. Do not bypass security warnings or submit confidential data. No verified paid settlement or customer revenue is claimed here.
