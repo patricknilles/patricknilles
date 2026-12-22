@@ -1,4 +1,4 @@
-# Signal Workforce — AI agent developer quickstart
+# AgentSkillGrid AI — AI agent developer quickstart
 
 No signup, no API key. Each tool offers a free example. Paid calls use x402 v2 USDC on Base. See [the catalog](https://patricknilles.github.io/patricknilles/agent-tools.html).
 
@@ -6,14 +6,14 @@ No signup, no API key. Each tool offers a free example. Paid calls use x402 v2 U
 
 ## 92 additional registry tools
 
-[Explore the registry](https://signal-workforce.goofybrine64.chatgpt.site/?utm_source=github&utm_medium=referral) for business economics, workforce calculations, marketing metrics, statistics, and data conversion. Free examples are available without payment. Purchase 100 prepaid credits for $4.99 at [card access](https://signal-workforce.goofybrine64.chatgpt.site/credits?utm_source=github&utm_medium=referral) or use an x402-compatible client at $0.005 USDC per successful registry request. The eight separately hosted workers have independent payment terms.
+[Explore the registry](https://agentskillgrid.com/?utm_source=github&utm_medium=referral) for business economics, workforce calculations, marketing metrics, statistics, and data conversion. Free examples are available without payment. Purchase 100 prepaid credits for $4.99 at [card access](https://agentskillgrid.com/credits?utm_source=github&utm_medium=referral) or use an x402-compatible client at $0.005 USDC per successful registry request. The eight separately hosted workers have independent payment terms.
 
-- [Capability catalog](https://signal-workforce.goofybrine64.chatgpt.site/catalog.json)
-- [OpenAPI](https://signal-workforce.goofybrine64.chatgpt.site/openapi.json)
-- [Agent guide](https://signal-workforce.goofybrine64.chatgpt.site/llms.txt)
-- [Practical guides](https://signal-workforce.goofybrine64.chatgpt.site/guides)
+- [Capability catalog](https://agentskillgrid.com/catalog.json)
+- [OpenAPI](https://agentskillgrid.com/openapi.json)
+- [Agent guide](https://agentskillgrid.com/llms.txt)
+- [Practical guides](https://agentskillgrid.com/guides)
 
-Free example: `curl 'https://signal-workforce.goofybrine64.chatgpt.site/api/sample/gross-margin'`. Example revenue 100 and cost 60 returns 40 percent. No payment is made by requesting the sample. Live card configuration is enabled; credit redemption was tested in sandbox only. Actual x402 settlement has not been independently tested.
+Free example: `curl 'https://agentskillgrid.com/api/sample/gross-margin'`. Example revenue 100 and cost 60 returns 40 percent. No payment is made by requesting the sample. Live card configuration is enabled; credit redemption was tested in sandbox only. Actual x402 settlement has not been independently tested.
 
 ## ProofRelay
 
