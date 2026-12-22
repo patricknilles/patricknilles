@@ -1,5 +1,5 @@
 {
-  "name": "Signal Workforce — AI agent capability catalog",
+  "name": "AgentSkillGrid AI — AI agent capability catalog",
   "payment": {
     "protocol": "x402",
     "version": 2,
@@ -72,7 +72,7 @@
     }
   ],
   "browser_wallet_signing": "disabled",
-  "description": "Signal Workforce: 92 deterministic paid tools for commercial calculations, recruiting, data, and automation, plus eight separately hosted specialist services. Free examples and machine-readable schemas; prepaid card credits or x402 for registry tools.",
+  "description": "AgentSkillGrid AI: 92 deterministic paid tools for commercial calculations, recruiting, data, and automation, plus eight separately hosted specialist services. Free examples and machine-readable schemas; prepaid card credits or x402 for registry tools.",
   "catalog_version": "2026-12-22",
   "discovery_only_workers": [
     {
@@ -142,28 +142,28 @@
   ],
   "discovery_notes": "services lists documented invocation contracts; discovery_only_workers lists public service homes and advertised prices, not verified invocation schemas. Verify the live quote and security status before paying.",
   "signal_workforce_registry": {
-    "homepage": "https://signal-workforce.goofybrine64.chatgpt.site/",
-    "catalog": "https://signal-workforce.goofybrine64.chatgpt.site/catalog.json?utm_source=github&utm_medium=referral",
-    "openapi": "https://signal-workforce.goofybrine64.chatgpt.site/openapi.json",
-    "agent_guide": "https://signal-workforce.goofybrine64.chatgpt.site/llms.txt",
-    "payment_discovery": "https://signal-workforce.goofybrine64.chatgpt.site/.well-known/x402",
+    "homepage": "https://agentskillgrid.com/",
+    "catalog": "https://agentskillgrid.com/catalog.json?utm_source=github&utm_medium=referral",
+    "openapi": "https://agentskillgrid.com/openapi.json",
+    "agent_guide": "https://agentskillgrid.com/llms.txt",
+    "payment_discovery": "https://agentskillgrid.com/.well-known/x402",
     "new_capabilities": 92,
     "price_usdc": "0.005",
     "payment_status": "Card production configuration verified enabled; sandbox checkout and credit redemption tested. Live card charge and real x402 settlement not performed.",
     "card_payment": {
-      "checkout": "https://signal-workforce.goofybrine64.chatgpt.site/credits?utm_source=github&utm_medium=referral",
-      "status": "https://signal-workforce.goofybrine64.chatgpt.site/api/card/status",
+      "checkout": "https://agentskillgrid.com/credits?utm_source=github&utm_medium=referral",
+      "status": "https://agentskillgrid.com/api/card/status",
       "pack_usd": 4.99,
       "credits": 100,
       "scope": "92 registry tools; separately hosted services have independent payment terms"
     },
-    "practical_guides": "https://signal-workforce.goofybrine64.chatgpt.site/guides",
-    "sitemap": "https://signal-workforce.goofybrine64.chatgpt.site/sitemap.xml"
+    "practical_guides": "https://agentskillgrid.com/guides",
+    "sitemap": "https://agentskillgrid.com/sitemap.xml"
   },
   "mcp": {
-    "endpoint": "https://signalworkforce.patricknilles.com/agent-mcp",
+    "endpoint": "https://agentskillgrid.com/agent-mcp",
     "transport": "streamable-http",
-    "documentation": "https://signalworkforce.patricknilles.com/integrations",
+    "documentation": "https://agentskillgrid.com/integrations",
     "descriptor": "https://github.com/patricknilles/patricknilles/blob/main/server.json",
     "free_methods": [
       "find_tools",
