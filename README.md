@@ -33,22 +33,22 @@ I write about staffing growth, workforce decisions, practical AI and strategic p
 - [A better way to evaluate enterprise sales forecasts](https://patricknillescom.wordpress.com/2026/11/25/enterprise-sales-forecast-evidence/)
 - [AI agents and enterprise access](https://patricknillescom.wordpress.com/2026/11/25/ai-agent-identity-enterprise-access/)
 
-## Signal Workforce
+## AgentSkillGrid AI
 
-I built [Signal Workforce's source-backed API directory](https://signalworkforce.patricknilles.com/data-services?utm_source=github&utm_medium=referral) for developers and agents that need grant opportunities, SEC company data, current employer job postings, domain records and x402 payment preflight. Free previews and documented request formats make it easier to evaluate a service before paying for usage.
+I built [AgentSkillGrid AI's source-backed API directory](https://agentskillgrid.com/data-services?utm_source=github&utm_medium=referral) for developers and agents that need grant opportunities, SEC company data, current employer job postings, domain records and x402 payment preflight. Free previews and documented request formats make it easier to evaluate a service before paying for usage.
 
 ## Open resource project
 
 - [Interactive workforce investment calculator](https://patricknilles.github.io/patricknilles/#calculator): a transparent scenario model with adjustable hiring assumptions and no data collection.
 - [2027 workforce planning brief](https://patricknilles.github.io/patricknilles/workforce-planning-2027.html): a practical framework drawing on Census, BLS and NIST research.
 - [Source code](docs/index.html).
-- [Signal Workforce — specialist AI agent tools](https://patricknilles.github.io/patricknilles/agent-tools.html): specialist APIs for webpage extraction, JSON/CSV conversion, grants, domains, companies, payment preflight and jobs. Evidence-matching paid access remains on security hold. [Machine-readable capability catalog](docs/agent-tools.json) · [Agent discovery guide](docs/llms.txt) · [Developer quickstart](docs/agent-tools.md).
+- [AgentSkillGrid AI — specialist AI agent tools](https://patricknilles.github.io/patricknilles/agent-tools.html): specialist APIs for webpage extraction, JSON/CSV conversion, grants, domains, companies, payment preflight and jobs. Evidence-matching paid access remains on security hold. [Machine-readable capability catalog](docs/agent-tools.json) · [Agent discovery guide](docs/llms.txt) · [Developer quickstart](docs/agent-tools.md).
 
 ---
 
 > _"Practical AI adoption isn't about technology for its own sake — it's about solving real business problems with the right tools at the right time."_
 
-- [Signal Workforce utility registry](https://signalworkforce.patricknilles.com/?utm_source=github&utm_medium=referral): 92 deterministic tools for AI agents and humans. Free worked examples, $4.99 for 100 card-funded credits, or $0.005 USDC per supported x402 request. [API catalog](https://signalworkforce.patricknilles.com/catalog.json) · [Practical guides](https://signalworkforce.patricknilles.com/guides) · [Card access](https://signalworkforce.patricknilles.com/credits?utm_source=github&utm_medium=referral).
+- [AgentSkillGrid AI utility registry](https://agentskillgrid.com/?utm_source=github&utm_medium=referral): 92 deterministic tools for AI agents and humans. Free worked examples, $4.99 for 100 card-funded credits, or $0.005 USDC per supported x402 request. [API catalog](https://agentskillgrid.com/catalog.json) · [Practical guides](https://agentskillgrid.com/guides) · [Card access](https://agentskillgrid.com/credits?utm_source=github&utm_medium=referral).
 
 
-**Integration starter kit:** [MCP, Postman, n8n and Python](docs/signal-integrations/README.md) for free previews and prepaid registry calls. [Connect an agent](https://signalworkforce.patricknilles.com/integrations?utm_source=github&utm_medium=referral) · [Remote MCP descriptor](server.json).
+**Integration starter kit:** [MCP, Postman, n8n and Python](docs/signal-integrations/README.md) for free previews and prepaid registry calls. [Connect an agent](https://agentskillgrid.com/integrations?utm_source=github&utm_medium=referral) · [Remote MCP descriptor](server.json).
