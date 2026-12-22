@@ -1,4 +1,4 @@
-# Signal Workforce — AI agent capability directory
+# AgentSkillGrid AI — AI agent capability directory
 
 > Specialist pay-per-use services for agents, developers and automated workflows. Discover workers by task; inspect provider schemas, live prices and security notices before invoking.
 
@@ -21,7 +21,7 @@
 No browser-wallet signing. Do not bypass security warnings or submit confidential data. No verified paid settlement or customer revenue is claimed here.
 
 ## Deployed shared utility registry
-- [Signal Workforce](https://signal-workforce.goofybrine64.chatgpt.site/): 92 additional deterministic, metered specialist tools; 0.005 USDC per call on Base. [Capability catalog](https://signal-workforce.goofybrine64.chatgpt.site/catalog.json) · [OpenAPI](https://signal-workforce.goofybrine64.chatgpt.site/openapi.json) · [x402 discovery](https://signal-workforce.goofybrine64.chatgpt.site/.well-known/x402). Live unsigned challenge verified; real settlement not independently tested.
+- [AgentSkillGrid AI](https://agentskillgrid.com/): 92 additional deterministic, metered specialist tools; 0.005 USDC per call on Base. [Capability catalog](https://agentskillgrid.com/catalog.json) · [OpenAPI](https://agentskillgrid.com/openapi.json) · [x402 discovery](https://agentskillgrid.com/.well-known/x402). Live unsigned challenge verified; real settlement not independently tested.
 
-- [Prepaid card access](https://signal-workforce.goofybrine64.chatgpt.site/credits): $4.99 for 100 credits, one per supported registry run. Only the 92 shared registry tools are in scope. [Live availability](https://signal-workforce.goofybrine64.chatgpt.site/api/card/status).
-- [Practical workflows](https://signal-workforce.goofybrine64.chatgpt.site/guides): worked examples for business economics, recruiting, marketing metrics, data conversion, and API integration.
+- [Prepaid card access](https://agentskillgrid.com/credits): $4.99 for 100 credits, one per supported registry run. Only the 92 shared registry tools are in scope. [Live availability](https://agentskillgrid.com/api/card/status).
+- [Practical workflows](https://agentskillgrid.com/guides): worked examples for business economics, recruiting, marketing metrics, data conversion, and API integration.
