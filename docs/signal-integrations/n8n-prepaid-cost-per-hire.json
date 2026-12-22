@@ -1,5 +1,5 @@
 {
-  "name": "Signal Workforce - prepaid cost per hire",
+  "name": "AgentSkillGrid AI - prepaid cost per hire",
   "nodes": [
     {
       "parameters": {},
@@ -15,7 +15,7 @@
     {
       "parameters": {
         "method": "POST",
-        "url": "https://signal-workforce.goofybrine64.chatgpt.site/api/card/run/recruiting-cost-per-hire",
+        "url": "https://agentskillgrid.com/api/card/run/recruiting-cost-per-hire",
         "authentication": "genericCredentialType",
         "genericAuthType": "httpHeaderAuth",
         "sendHeaders": true,
