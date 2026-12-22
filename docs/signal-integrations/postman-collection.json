@@ -1,13 +1,13 @@
 {
   "info": {
-    "name": "Signal Workforce | Free developer examples",
-    "description": "Four read-only public endpoints for exploring Signal Workforce. No credentials, payment or personal data required. Fixed samples are illustrative rather than customizable. Do not loop or bypass service limits. For custom paid tool usage, review terms and checkout at https://signalworkforce.patricknilles.com/credits?utm_source=github&utm_medium=referral&utm_campaign=postman_examples . Request workflow help at https://signalworkforce.patricknilles.com/demo?utm_source=github&utm_medium=referral&utm_campaign=postman_examples .",
+    "name": "AgentSkillGrid AI | Free developer examples",
+    "description": "Four read-only public endpoints for exploring AgentSkillGrid AI. No credentials, payment or personal data required. Fixed samples are illustrative rather than customizable. Do not loop or bypass service limits. For custom paid tool usage, review terms and checkout at https://agentskillgrid.com/credits?utm_source=github&utm_medium=referral&utm_campaign=postman_examples . Request workflow help at https://agentskillgrid.com/demo?utm_source=github&utm_medium=referral&utm_campaign=postman_examples .",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },
   "variable": [
     {
       "key": "baseUrl",
-      "value": "https://signalworkforce.patricknilles.com",
+      "value": "https://agentskillgrid.com",
       "type": "string"
     }
   ],
