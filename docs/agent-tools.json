@@ -18,7 +18,9 @@
       "example_request": {
         "quote": "Example Domain",
         "url": "https://example.com/"
-      }
+      },
+      "security_status": "wallet_domain_classification_under_review",
+      "paid_use_recommendation": "Wait for clearance; do not bypass security warnings."
     },
     {
       "name": "PageSignal",
@@ -50,5 +52,6 @@
         ]
       }
     }
-  ]
+  ],
+  "browser_wallet_signing": "disabled"
 }
