@@ -1,13 +1,13 @@
 {
   "openapi": "3.0.3",
   "info": {
-    "title": "Signal Workforce - free API examples",
+    "title": "AgentSkillGrid AI - free API examples",
     "version": "1.0.0",
-    "description": "Read-only examples for business and recruiting APIs. Fixed example inputs only. No card or crypto charges. Custom paid use via https://signalworkforce.patricknilles.com/credits?utm_source=rapidapi&utm_medium=referral; consult https://signalworkforce.patricknilles.com/integrations for details."
+    "description": "Read-only examples for business and recruiting APIs. Fixed example inputs only. No card or crypto charges. Custom paid use via https://agentskillgrid.com/credits?utm_source=rapidapi&utm_medium=referral; consult https://agentskillgrid.com/integrations for details."
   },
   "servers": [
     {
-      "url": "https://signalworkforce.patricknilles.com"
+      "url": "https://agentskillgrid.com"
     }
   ],
   "paths": {
