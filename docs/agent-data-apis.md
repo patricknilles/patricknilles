@@ -1,4 +1,6 @@
-# Five source-backed APIs for people and AI agents
+# Signal Workforce: five source-backed APIs for people and AI agents
+
+[Explore source-backed APIs and free previews](https://signal-workforce.goofybrine64.chatgpt.site/data-services?utm_source=github&utm_medium=referral). These services retrieve public-source data or inspect payment requirements; they are separate from the 92 credit-funded registry utilities.
 
 Live limited previews are free. Full API requests are priced per call in USDC on Base with x402 v2. No API keys or browser wallet connection. Use an authorized client and independently inspect payment terms before signing. Paid settlement has not yet been independently confirmed.
 
