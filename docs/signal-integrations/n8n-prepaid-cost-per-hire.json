@@ -1,0 +1,64 @@
+{
+  "name": "Signal Workforce - prepaid cost per hire",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "38e8fd9c-ebf2-40f9-8d28-f8209915b652",
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://signal-workforce.goofybrine64.chatgpt.site/api/card/run/recruiting-cost-per-hire",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Idempotency-Key",
+              "value": "REPLACE-WITH-UNIQUE-REQUEST-ID"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\"cost\":1000,\"hires\":2}",
+        "options": {
+          "timeout": 30000
+        }
+      },
+      "id": "6ca224f6-7ad0-43fb-a1f5-9c3e0dbbffb7",
+      "name": "Run cost per hire (one credit)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        320,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Run cost per hire (one credit)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  }
+}
