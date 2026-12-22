@@ -159,5 +159,23 @@
     },
     "practical_guides": "https://signal-workforce.goofybrine64.chatgpt.site/guides",
     "sitemap": "https://signal-workforce.goofybrine64.chatgpt.site/sitemap.xml"
+  },
+  "mcp": {
+    "endpoint": "https://signalworkforce.patricknilles.com/agent-mcp",
+    "transport": "streamable-http",
+    "documentation": "https://signalworkforce.patricknilles.com/integrations",
+    "descriptor": "https://github.com/patricknilles/patricknilles/blob/main/server.json",
+    "free_methods": [
+      "find_tools",
+      "get_fixed_example"
+    ],
+    "paid_method": {
+      "name": "run_prepaid_tool",
+      "requires_existing_prepaid_credits": true,
+      "credential_header": "X-Signal-Access-Token",
+      "requires_explicit_one_credit_approval": true,
+      "idempotency": true
+    },
+    "proofrelay_excluded": true
   }
 }
