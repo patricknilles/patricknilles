@@ -1,0 +1,54 @@
+{
+  "name": "Patrick Nilles agent tools",
+  "payment": {
+    "protocol": "x402",
+    "version": 2,
+    "network": "eip155:8453",
+    "asset": "USDC"
+  },
+  "services": [
+    {
+      "name": "ProofRelay",
+      "description": "Find exact quotations in public sources and return evidence metadata and source fingerprints. Not factual-truth verification.",
+      "method": "POST",
+      "endpoint": "https://proofrelay-evidence-check.goofybrine64.chatgpt.site/api/verify",
+      "price_usdc": "0.01",
+      "openapi": "https://proofrelay-evidence-check.goofybrine64.chatgpt.site/openapi.json",
+      "sample": "https://proofrelay-evidence-check.goofybrine64.chatgpt.site/api/sample",
+      "example_request": {
+        "quote": "Example Domain",
+        "url": "https://example.com/"
+      }
+    },
+    {
+      "name": "PageSignal",
+      "description": "Extract readable public web page text, titles, headings and links. Honors access restrictions; HTML only.",
+      "method": "POST",
+      "endpoint": "https://pagesignal-web-data.goofybrine64.chatgpt.site/api/extract",
+      "price_usdc": "0.01",
+      "openapi": "https://pagesignal-web-data.goofybrine64.chatgpt.site/openapi.json",
+      "sample": "https://pagesignal-web-data.goofybrine64.chatgpt.site/api/sample",
+      "example_request": {
+        "url": "https://example.com/"
+      }
+    },
+    {
+      "name": "SchemaShift",
+      "description": "Convert JSON records to CSV or CSV to JSON with validation. Do not submit confidential data.",
+      "method": "POST",
+      "endpoint": "https://schemashift-data-conversion.goofybrine64.chatgpt.site/api/convert",
+      "price_usdc": "0.005",
+      "openapi": "https://schemashift-data-conversion.goofybrine64.chatgpt.site/openapi.json",
+      "sample": "https://schemashift-data-conversion.goofybrine64.chatgpt.site/api/sample",
+      "example_request": {
+        "format": "json-to-csv",
+        "rows": [
+          {
+            "name": "Example",
+            "count": 2
+          }
+        ]
+      }
+    }
+  ]
+}
