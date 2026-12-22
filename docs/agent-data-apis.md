@@ -60,3 +60,6 @@ Current public Greenhouse and Lever listings by employer board.
 - Example request: `{"provider":"greenhouse","board":"stripe"}`
 
 Source availability varies. No guarantee of successful payment or third-party data accuracy; never bypass a security warning.
+
+
+**Integration starter kit:** [n8n workflows and Python client](signal-integrations/README.md) for free source-data previews and prepaid registry calls.
