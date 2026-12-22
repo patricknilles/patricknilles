@@ -1,5 +1,5 @@
 {
-  "name": "Patrick Nilles agent tools",
+  "name": "Signal Workforce — AI agent capability catalog",
   "payment": {
     "protocol": "x402",
     "version": 2,
@@ -20,7 +20,13 @@
         "url": "https://example.com/"
       },
       "security_status": "wallet_domain_classification_under_review",
-      "paid_use_recommendation": "Wait for clearance; do not bypass security warnings."
+      "paid_use_recommendation": "Wait for clearance; do not bypass security warnings.",
+      "task_keywords": [
+        "quotation verification",
+        "source evidence",
+        "citation check",
+        "exact quote match"
+      ]
     },
     {
       "name": "PageSignal",
@@ -32,7 +38,13 @@
       "sample": "https://pagesignal-web-data.goofybrine64.chatgpt.site/api/sample",
       "example_request": {
         "url": "https://example.com/"
-      }
+      },
+      "task_keywords": [
+        "web data extraction",
+        "readable page text",
+        "HTML fetch",
+        "extract headings and links"
+      ]
     },
     {
       "name": "SchemaShift",
@@ -50,8 +62,83 @@
             "count": 2
           }
         ]
-      }
+      },
+      "task_keywords": [
+        "JSON to CSV",
+        "CSV to JSON",
+        "structured data conversion",
+        "format validation"
+      ]
     }
   ],
-  "browser_wallet_signing": "disabled"
+  "browser_wallet_signing": "disabled",
+  "description": "Specialized pay-per-use workers for AI agents and developers: evidence matching, web data extraction, format conversion, grants, domains, company research, agent evaluation and job intelligence.",
+  "catalog_version": "2026-12-21",
+  "discovery_only_workers": [
+    {
+      "name": "GrantSignal",
+      "description": "Grant and funding opportunity intelligence",
+      "task_keywords": [
+        "grant search",
+        "funding opportunities",
+        "grant research",
+        "funding intelligence"
+      ],
+      "homepage": "https://grantsignal-data-api.goofybrine64.chatgpt.site/",
+      "price_usdc": "0.02",
+      "contract_status": "Review provider documentation before invoking; endpoint and request schema not verified in this catalog update."
+    },
+    {
+      "name": "DomainSignal",
+      "description": "Domain intelligence and lookup",
+      "task_keywords": [
+        "domain lookup",
+        "domain intelligence",
+        "domain research"
+      ],
+      "homepage": "https://domainsignal-data-api.goofybrine64.chatgpt.site/",
+      "price_usdc": "0.01",
+      "contract_status": "Review provider documentation before invoking; endpoint and request schema not verified in this catalog update."
+    },
+    {
+      "name": "CompanySignal",
+      "description": "Company and business intelligence",
+      "task_keywords": [
+        "company research",
+        "business intelligence",
+        "company lookup",
+        "vendor research"
+      ],
+      "homepage": "https://companysignal-data-api.goofybrine64.chatgpt.site/",
+      "price_usdc": "0.05",
+      "contract_status": "Review provider documentation before invoking; endpoint and request schema not verified in this catalog update."
+    },
+    {
+      "name": "AgentTrust",
+      "description": "AI agent evaluation and trust intelligence",
+      "task_keywords": [
+        "agent evaluation",
+        "agent trust",
+        "agent screening",
+        "agent discovery"
+      ],
+      "homepage": "https://agenttrust-data-api.goofybrine64.chatgpt.site/",
+      "price_usdc": "0.02",
+      "contract_status": "Review provider documentation before invoking; endpoint and request schema not verified in this catalog update."
+    },
+    {
+      "name": "JobSignal",
+      "description": "Job opportunity intelligence",
+      "task_keywords": [
+        "job research",
+        "job intelligence",
+        "job discovery",
+        "employment opportunities"
+      ],
+      "homepage": "https://jobsignal-data-api.goofybrine64.chatgpt.site/",
+      "price_usdc": "0.02",
+      "contract_status": "Review provider documentation before invoking; endpoint and request schema not verified in this catalog update."
+    }
+  ],
+  "discovery_notes": "services lists documented invocation contracts; discovery_only_workers lists public service homes and advertised prices, not verified invocation schemas. Verify the live quote and security status before paying."
 }
