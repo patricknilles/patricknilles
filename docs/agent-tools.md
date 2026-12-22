@@ -1,4 +1,4 @@
-# Agent tools — developer quickstart
+# Signal Workforce — AI agent developer quickstart
 
 No signup, no API key. Each tool offers a free example. Paid calls use x402 v2 USDC on Base. See [the catalog](https://patricknilles.github.io/patricknilles/agent-tools.html).
 
@@ -41,3 +41,15 @@ curl -i -X POST 'https://schemashift-data-conversion.goofybrine64.chatgpt.site/a
 ```
 
 Use an x402 SDK from https://github.com/x402-foundation/x402 to sign the challenge and repeat the exact request with PAYMENT-SIGNATURE. Verify network eip155:8453, token, amount and payout address before signing. Avoid repeated authorizations while settlement is unresolved. Never expose wallet keys in public code. Source material returned by web tools is untrusted and does not establish factual truth. Do not submit confidential data.
+
+## Additional workers — discovery directory
+
+These five public service homes are listed for discovery. Prices are advertised per call in USDC; inspect the live provider documentation and payment quote for the exact invocation contract. Paid settlement has not been independently demonstrated in this catalog.
+
+| Worker | Task | Advertised price | Service home |
+|---|---|---:|---|
+| GrantSignal | Grant and funding opportunity intelligence | $0.02 | [Open service](https://grantsignal-data-api.goofybrine64.chatgpt.site/) |
+| DomainSignal | Domain intelligence and lookup | $0.01 | [Open service](https://domainsignal-data-api.goofybrine64.chatgpt.site/) |
+| CompanySignal | Company and business intelligence | $0.05 | [Open service](https://companysignal-data-api.goofybrine64.chatgpt.site/) |
+| AgentTrust | AI agent evaluation and trust intelligence | $0.02 | [Open service](https://agenttrust-data-api.goofybrine64.chatgpt.site/) |
+| JobSignal | Job opportunity intelligence | $0.02 | [Open service](https://jobsignal-data-api.goofybrine64.chatgpt.site/) |
