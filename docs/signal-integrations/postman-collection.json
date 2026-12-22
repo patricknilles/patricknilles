@@ -1,0 +1,126 @@
+{
+  "info": {
+    "name": "Signal Workforce | Free developer examples",
+    "description": "Four read-only public endpoints for exploring Signal Workforce. No credentials, payment or personal data required. Fixed samples are illustrative rather than customizable. Do not loop or bypass service limits. For custom paid tool usage, review terms and checkout at https://signalworkforce.patricknilles.com/credits?utm_source=github&utm_medium=referral&utm_campaign=postman_examples . Request workflow help at https://signalworkforce.patricknilles.com/demo?utm_source=github&utm_medium=referral&utm_campaign=postman_examples .",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "https://signalworkforce.patricknilles.com",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "Cost per hire — free fixed sample",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/sample/recruiting-cost-per-hire",
+        "description": "$1,000 divided by two hires. This is a fixed demonstration, not custom input."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Returns HTTP 200\", () => pm.response.to.have.status(200));",
+              "pm.test(\"Returns JSON\", () => pm.response.to.be.json);",
+              "pm.test(\"Example equals $500\", () => pm.expect(pm.response.json().example_result).to.eql(500));",
+              "pm.test(\"Sample only\", () => pm.expect(pm.response.json().sample_only).to.eql(true));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Gross margin — free fixed sample",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/sample/gross-margin",
+        "description": "$100 revenue and $60 cost. This is a fixed demonstration, not custom input."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Returns HTTP 200\", () => pm.response.to.have.status(200));",
+              "pm.test(\"Returns JSON\", () => pm.response.to.be.json);",
+              "pm.test(\"Example equals 40%\", () => pm.expect(pm.response.json().example_result).to.eql(40));",
+              "pm.test(\"Sample only\", () => pm.expect(pm.response.json().sample_only).to.eql(true));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Capability catalog",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/catalog.json",
+        "description": "Discover available utility tool IDs, schemas and payment information; this does not execute any paid tools."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Returns HTTP 200\", () => pm.response.to.have.status(200));",
+              "pm.test(\"Returns JSON\", () => pm.response.to.be.json);",
+              "pm.test(\"Contains a service list\", () => pm.expect(pm.response.json().services).to.be.an(\"array\").that.is.not.empty);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "OpenAPI specification",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/openapi.json",
+        "description": "Machine-readable interface documentation only; no payment authorized."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Returns HTTP 200\", () => pm.response.to.have.status(200));",
+              "pm.test(\"Returns JSON\", () => pm.response.to.be.json);",
+              "pm.test(\"Contains OpenAPI paths\", () => pm.expect(pm.response.json().paths).to.be.an(\"object\"));"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
