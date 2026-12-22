@@ -1,0 +1,93 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "Signal Workforce - free API examples",
+    "version": "1.0.0",
+    "description": "Read-only examples for business and recruiting APIs. Fixed example inputs only. No card or crypto charges. Custom paid use via https://signalworkforce.patricknilles.com/credits?utm_source=rapidapi&utm_medium=referral; consult https://signalworkforce.patricknilles.com/integrations for details."
+  },
+  "servers": [
+    {
+      "url": "https://signalworkforce.patricknilles.com"
+    }
+  ],
+  "paths": {
+    "/api/sample/recruiting-cost-per-hire": {
+      "get": {
+        "operationId": "recruiting_cost_per_hire",
+        "summary": "Cost per hire fixed example",
+        "description": "Free read-only example or capability discovery. No custom paid runs.",
+        "responses": {
+          "200": {
+            "description": "JSON response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                },
+                "example": {
+                  "tool": "recruiting-cost-per-hire",
+                  "example_request": {
+                    "cost": 1000,
+                    "hires": 2
+                  },
+                  "example_result": 500,
+                  "sample_only": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/sample/gross-margin": {
+      "get": {
+        "operationId": "gross_margin",
+        "summary": "Gross margin fixed example",
+        "description": "Free read-only example or capability discovery. No custom paid runs.",
+        "responses": {
+          "200": {
+            "description": "JSON response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                },
+                "example": {
+                  "tool": "gross-margin",
+                  "example_request": {
+                    "revenue": 100,
+                    "cost": 60
+                  },
+                  "example_result": 40,
+                  "sample_only": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/catalog.json": {
+      "get": {
+        "operationId": "catalog",
+        "summary": "Capability catalog",
+        "description": "Free read-only example or capability discovery. No custom paid runs.",
+        "responses": {
+          "200": {
+            "description": "JSON response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
