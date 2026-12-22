@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.patricknilles/signal-workforce",
+  "title": "Signal Workforce",
+  "description": "Find and preview 92 deterministic business, recruiting and data tools. Optional prepaid runs.",
+  "version": "1.0.0",
+  "websiteUrl": "https://signalworkforce.patricknilles.com/integrations",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://signalworkforce.patricknilles.com/agent-mcp",
+      "headers": [
+        {
+          "name": "X-Signal-Access-Token",
+          "description": "Optional private prepaid account token for approved paid custom runs only. Not needed for search or samples.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
