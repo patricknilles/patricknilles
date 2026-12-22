@@ -1,0 +1,149 @@
+{
+  "name": "Signal Workforce - free API examples",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "4067fd2a-9d93-4095-b710-9954cfaaadf0",
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "url": "https://companysignal-data-api.goofybrine64.chatgpt.site/api/preview",
+        "options": {
+          "timeout": 30000
+        },
+        "method": "POST",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\"company\": \"AAPL\"}"
+      },
+      "id": "d19a39d2-1090-4165-9d7e-a08e254e42e9",
+      "name": "Company research",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        320,
+        -360
+      ]
+    },
+    {
+      "parameters": {
+        "url": "https://jobsignal-data-api.goofybrine64.chatgpt.site/api/preview",
+        "options": {
+          "timeout": 30000
+        },
+        "method": "POST",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\"provider\": \"greenhouse\", \"board\": \"stripe\"}"
+      },
+      "id": "1dc89f81-0493-4100-92e5-f77a14d9a6bb",
+      "name": "Employer jobs",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        320,
+        -180
+      ]
+    },
+    {
+      "parameters": {
+        "url": "https://grantsignal-data-api.goofybrine64.chatgpt.site/api/preview",
+        "options": {
+          "timeout": 30000
+        },
+        "method": "POST",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\"keyword\": \"small business\", \"limit\": 3}"
+      },
+      "id": "ba202e20-2a64-4388-b325-bfa85bb4b310",
+      "name": "Grant opportunities",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        320,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "url": "https://domainsignal-data-api.goofybrine64.chatgpt.site/api/preview",
+        "options": {
+          "timeout": 30000
+        },
+        "method": "POST",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\"domain\": \"example.com\"}"
+      },
+      "id": "e4b28922-8114-4819-af6d-95b0869c9221",
+      "name": "Domain records",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        320,
+        180
+      ]
+    },
+    {
+      "parameters": {
+        "url": "https://signal-workforce.goofybrine64.chatgpt.site/api/sample/recruiting-cost-per-hire",
+        "options": {
+          "timeout": 30000
+        }
+      },
+      "id": "fe597758-e621-4604-b21d-bccffec2737a",
+      "name": "Cost per hire",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        320,
+        360
+      ]
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Company research",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Employer jobs",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Grant opportunities",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Domain records",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Cost per hire",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  }
+}
