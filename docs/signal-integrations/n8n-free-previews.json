@@ -94,7 +94,7 @@
     },
     {
       "parameters": {
-        "url": "https://signal-workforce.goofybrine64.chatgpt.site/api/sample/recruiting-cost-per-hire",
+        "url": "https://signalworkforce.patricknilles.com/api/sample/recruiting-cost-per-hire",
         "options": {
           "timeout": 30000
         }
@@ -106,6 +106,22 @@
       "position": [
         320,
         360
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## Test public-source data and calculations for an automation\n1. Import this workflow and click Execute Workflow once. No credentials or payments needed.\n2. Each branch returns a separate limited preview. Select each node to inspect JSON and source information. Change the public ticker, employer board, grant keyword or domain to suit your test; use public, non-sensitive inputs only.\n3. The fixed recruiting-cost-per-hire sample is $1,000 / 2 = $500. It is an example, not a custom paid API call.\n4. Keep this manual: preview caps apply. If a preview fails, inspect the status and upstream availability rather than loop or bypass limits.\n[Signal Workforce documentation](https://signalworkforce.patricknilles.com/data-services)",
+        "height": 340,
+        "width": 530,
+        "color": 4
+      },
+      "id": "15fb7897-0ca1-4d88-819b-254139b9be43",
+      "name": "Setup and preview limits",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -590,
+        -300
       ]
     }
   ],
