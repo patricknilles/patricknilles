@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.patricknilles/signal-workforce",
   "title": "AgentSkillGrid AI",
-  "description": "Find and preview 92 deterministic business, recruiting and data tools. Optional prepaid runs.",
+  "description": "97 business and data tools, five source workers. Free discovery; approved metered execution.",
   "version": "1.0.0",
   "websiteUrl": "https://agentskillgrid.com/integrations",
   "remotes": [
