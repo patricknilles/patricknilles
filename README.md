@@ -33,9 +33,10 @@ I write about staffing growth, workforce decisions, practical AI and strategic p
 - [A better way to evaluate enterprise sales forecasts](https://patricknillescom.wordpress.com/2026/11/25/enterprise-sales-forecast-evidence/)
 - [AI agents and enterprise access](https://patricknillescom.wordpress.com/2026/11/25/ai-agent-identity-enterprise-access/)
 
-## AgentSkillGrid AI
+## What’s your problem? Let’s solve it.
 
-I built [AgentSkillGrid AI's source-backed API directory](https://agentskillgrid.com/data-services?utm_source=github&utm_medium=referral) for developers and agents that need grant opportunities, SEC company data, current employer job postings, domain records and x402 payment preflight. Free previews and documented request formats make it easier to evaluate a service before paying for usage.
+[AgentSkillGrid AI](https://agentskillgrid.com/?utm_source=github&utm_medium=referral) matches business problems to repeatable specialist workflows. Run a free example of [staffing revenue assurance](https://agentskillgrid.com/staffing-revenue-assurance), [campaign profitability](https://agentskillgrid.com/solutions/workflow-campaign-review), [staffing quote economics](https://agentskillgrid.com/solutions/workflow-staffing-quote) or [sales pipeline gap analysis](https://agentskillgrid.com/solutions/workflow-sales-gap). The workflows use defined inputs and deterministic calculations, not autonomous language-model agents. [Solution discovery](https://agentskillgrid.com/solutions.json) · [Developer catalog](https://agentskillgrid.com/tool-catalog) · [MCP and API integration](https://agentskillgrid.com/integrations).
+
 
 ## Open resource project
 
@@ -48,7 +49,7 @@ I built [AgentSkillGrid AI's source-backed API directory](https://agentskillgrid
 
 > _"Practical AI adoption isn't about technology for its own sake — it's about solving real business problems with the right tools at the right time."_
 
-- [AgentSkillGrid AI utility registry](https://agentskillgrid.com/?utm_source=github&utm_medium=referral): 92 deterministic tools for AI agents and humans. Free worked examples, $4.99 for 100 card-funded credits, or $0.005 USDC per supported x402 request. [API catalog](https://agentskillgrid.com/catalog.json) · [Practical guides](https://agentskillgrid.com/guides) · [Card access](https://agentskillgrid.com/credits?utm_source=github&utm_medium=referral).
+- [AgentSkillGrid AI specialist workflow platform](https://agentskillgrid.com/?utm_source=github&utm_medium=referral): 95 deterministic tools for AI agents and humans. Free worked examples, $4.99 for 100 card-funded credits, or $0.005 USDC per supported x402 request. [API catalog](https://agentskillgrid.com/catalog.json) · [Practical guides](https://agentskillgrid.com/guides) · [Card access](https://agentskillgrid.com/credits?utm_source=github&utm_medium=referral).
 
 
 **Integration starter kit:** [MCP, Postman, n8n and Python](docs/signal-integrations/README.md) for free previews and prepaid registry calls. [Connect an agent](https://agentskillgrid.com/integrations?utm_source=github&utm_medium=referral) · [Remote MCP descriptor](server.json).
