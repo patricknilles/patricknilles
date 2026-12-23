@@ -8,6 +8,20 @@ Free fixed examples require no account. Custom registry calls support prepaid cr
 
 [AgentSkillGrid AI](https://agentskillgrid.com/?utm_source=github&utm_medium=referral) matches business problems to repeatable specialist workflows. Run a free example of [staffing revenue assurance](https://agentskillgrid.com/staffing-revenue-assurance), [campaign profitability](https://agentskillgrid.com/solutions/workflow-campaign-review), [staffing quote economics](https://agentskillgrid.com/solutions/workflow-staffing-quote) or [sales pipeline gap analysis](https://agentskillgrid.com/solutions/workflow-sales-gap). The workflows use defined inputs and deterministic calculations, not autonomous language-model agents. [Solution discovery](https://agentskillgrid.com/solutions.json) · [Developer catalog](https://agentskillgrid.com/tool-catalog) · [MCP and API integration](https://agentskillgrid.com/integrations).
 
+## Connect your own AI agent
+
+Send a business outcome as JSON to the free problem router (no token or payment):
+
+```sh
+curl -X POST 'https://agentskillgrid.com/api/solutions/match' \
+  -H 'Content-Type: application/json' \
+  -d '{"problem":"When should I reorder inventory?"}'
+```
+
+The response recommends `reorder-point`; inspect the free fixed example at [the tool page](https://agentskillgrid.com/tools/reorder-point) (daily demand 10, lead time 5 days, safety stock 20, result 70). If no verified match exists, the response reports `unsupported` or asks for clarification. See the [OpenAPI contract](https://agentskillgrid.com/openapi.json) and [machine-readable solutions](https://agentskillgrid.com/solutions.json).
+
+For an MCP-compatible client, connect to `https://agentskillgrid.com/agent-mcp`; use `find_tools` then `get_fixed_example`. To execute with custom input, configure your private prepaid access token in the trusted client header `X-Signal-Access-Token` and call `run_prepaid_tool` only with explicit approval and a unique idempotency key. This submits bounded validated inputs and returns structured results; it never grants arbitrary database access. Do not include secrets or confidential data in problem text. [Integration instructions](https://agentskillgrid.com/integrations).
+
 ## 95 registry tools
 
 [Explore the registry](https://agentskillgrid.com/?utm_source=github&utm_medium=referral) for business economics, workforce calculations, marketing metrics, statistics, and data conversion. Free examples are available without payment. Purchase 100 prepaid credits for $4.99 at [card access](https://agentskillgrid.com/credits?utm_source=github&utm_medium=referral) or use an x402-compatible client at $0.005 USDC per successful registry request. The eight separately hosted workers have independent payment terms.
