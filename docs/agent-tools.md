@@ -22,7 +22,14 @@ The response recommends `reorder-point`; inspect the free fixed example at [the 
 
 For an MCP-compatible client, connect to `https://agentskillgrid.com/agent-mcp`; use `find_tools` then `get_fixed_example`. To execute with custom input, configure your private prepaid access token in the trusted client header `X-Signal-Access-Token` and call `run_prepaid_tool` only with explicit approval and a unique idempotency key. This submits bounded validated inputs and returns structured results; it never grants arbitrary database access. Do not include secrets or confidential data in problem text. [Integration instructions](https://agentskillgrid.com/integrations).
 
-## 95 registry tools
+## Full business diagnostic workflows
+
+- [Profitability diagnostic](https://agentskillgrid.com/solutions/workflow-profit-diagnostic) — current gross/operating margins, break-even volume, target selling price and independent pricing/direct-cost scenarios. [Free sample JSON](https://agentskillgrid.com/api/sample/workflow-profit-diagnostic).
+- [Cash-flow diagnostic](https://agentskillgrid.com/solutions/workflow-cash-diagnostic) — baseline receipts/outflows, minimum reserve and stressed runway. [Free sample JSON](https://agentskillgrid.com/api/sample/workflow-cash-diagnostic).
+
+Both accept structured numeric inputs via existing prepaid or eligible x402 access. The free `POST /api/solutions/match` returns contextual follow-up choices (`followups`) where applicable; submit the selected `problem` value to that same endpoint to refine the result. MCP `find_tools` ranks matching workflows first. Examples are synthetic, not forecasts or guaranteed improvements. Custom runs require approved payment; no autonomous LLM inference is claimed.
+
+## 97 registry tools
 
 [Explore the registry](https://agentskillgrid.com/?utm_source=github&utm_medium=referral) for business economics, workforce calculations, marketing metrics, statistics, and data conversion. Free examples are available without payment. Purchase 100 prepaid credits for $4.99 at [card access](https://agentskillgrid.com/credits?utm_source=github&utm_medium=referral) or use an x402-compatible client at $0.005 USDC per successful registry request. The eight separately hosted workers have independent payment terms.
 
