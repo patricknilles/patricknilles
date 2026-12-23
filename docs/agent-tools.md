@@ -31,14 +31,14 @@ Both accept structured numeric inputs via existing prepaid or eligible x402 acce
 
 ## 97 registry tools
 
-[Explore the registry](https://agentskillgrid.com/?utm_source=github&utm_medium=referral) for business economics, workforce calculations, marketing metrics, statistics, and data conversion. Free examples are available without payment. Purchase 100 prepaid credits for $4.99 at [card access](https://agentskillgrid.com/credits?utm_source=github&utm_medium=referral) or use an x402-compatible client at $0.005 USDC per successful registry request. The eight separately hosted workers have independent payment terms.
+[Explore the registry](https://agentskillgrid.com/?utm_source=github&utm_medium=referral) for business economics, workforce calculations, marketing metrics, statistics, and data conversion. Free examples are available without payment. Start with 3 prepaid credits for $1.49 (Quick Try), or choose 100 for $4.99, 500 for $19.99, or 1,500 for $49.99, plus applicable tax at [card access](https://agentskillgrid.com/credits?utm_source=github&utm_medium=referral) or use an x402-compatible client at $0.005 USDC per successful registry request. The eight separately hosted workers have independent payment terms.
 
 - [Capability catalog](https://agentskillgrid.com/catalog.json)
 - [OpenAPI](https://agentskillgrid.com/openapi.json)
 - [Agent guide](https://agentskillgrid.com/llms.txt)
 - [Practical guides](https://agentskillgrid.com/guides)
 
-Free example: `curl 'https://agentskillgrid.com/api/sample/gross-margin'`. Example revenue 100 and cost 60 returns 40 percent. No payment is made by requesting the sample. Live card configuration is enabled; credit redemption was tested in sandbox only. Actual x402 settlement has not been independently tested.
+Free example: `curl 'https://agentskillgrid.com/api/sample/gross-margin'`. Example revenue 100 and cost 60 returns 40 percent. No payment is made by requesting the sample. Live card configuration includes Quick Try; credit fulfillment was tested with local and sandbox fixtures, not a live purchase. Actual x402 settlement has not been independently tested.
 
 ## ProofRelay
 
