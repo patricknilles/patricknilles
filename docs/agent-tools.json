@@ -72,7 +72,7 @@
     }
   ],
   "browser_wallet_signing": "disabled",
-  "description": "AgentSkillGrid AI: 92 deterministic paid tools for commercial calculations, recruiting, data, and automation, plus eight separately hosted specialist services. Free examples and machine-readable schemas; prepaid card credits or x402 for registry tools.",
+  "description": "What’s your problem? Let’s solve it. AgentSkillGrid AI matches business requests to supported specialist workflows with defined inputs, checks and inspectable results. 95 deterministic registry tools plus eight separately hosted services; rule-based routing rather than autonomous LLM agents.",
   "catalog_version": "2026-12-22",
   "discovery_only_workers": [
     {
@@ -147,7 +147,7 @@
     "openapi": "https://agentskillgrid.com/openapi.json",
     "agent_guide": "https://agentskillgrid.com/llms.txt",
     "payment_discovery": "https://agentskillgrid.com/.well-known/x402",
-    "new_capabilities": 92,
+    "new_capabilities": 95,
     "price_usdc": "0.005",
     "payment_status": "Card production configuration verified enabled; sandbox checkout and credit redemption tested. Live card charge and real x402 settlement not performed.",
     "card_payment": {
@@ -155,10 +155,17 @@
       "status": "https://agentskillgrid.com/api/card/status",
       "pack_usd": 4.99,
       "credits": 100,
-      "scope": "92 registry tools; separately hosted services have independent payment terms"
+      "scope": "95 registry tools; separate providers have independent terms"
     },
     "practical_guides": "https://agentskillgrid.com/guides",
-    "sitemap": "https://agentskillgrid.com/sitemap.xml"
+    "sitemap": "https://agentskillgrid.com/sitemap.xml",
+    "solutions": "https://agentskillgrid.com/solutions.json",
+    "match": {
+      "method": "POST",
+      "endpoint": "https://agentskillgrid.com/api/solutions/match",
+      "free": true
+    },
+    "tool_catalog": "https://agentskillgrid.com/tool-catalog"
   },
   "mcp": {
     "endpoint": "https://agentskillgrid.com/agent-mcp",
