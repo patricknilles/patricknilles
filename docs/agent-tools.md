@@ -1,10 +1,14 @@
 # AgentSkillGrid AI — AI agent developer quickstart
 
-No signup, no API key. Each tool offers a free example. Paid calls use x402 v2 USDC on Base. See [the catalog](https://patricknilles.github.io/patricknilles/agent-tools.html).
+Free fixed examples require no account. Custom registry calls support prepaid credentials or eligible x402 clients. Separate services have independent terms. See [the catalog](https://patricknilles.github.io/patricknilles/agent-tools.html).
 
 > **Security update: ProofRelay's wallet-domain classification is under review. Browser wallet signing has been removed across the three utilities. Do not bypass wallet or operator security warnings. Wait for clearance before initiating paid ProofRelay requests.**
 
-## 92 additional registry tools
+## What’s your problem? Let’s solve it.
+
+[AgentSkillGrid AI](https://agentskillgrid.com/?utm_source=github&utm_medium=referral) matches business problems to repeatable specialist workflows. Run a free example of [staffing revenue assurance](https://agentskillgrid.com/staffing-revenue-assurance), [campaign profitability](https://agentskillgrid.com/solutions/workflow-campaign-review), [staffing quote economics](https://agentskillgrid.com/solutions/workflow-staffing-quote) or [sales pipeline gap analysis](https://agentskillgrid.com/solutions/workflow-sales-gap). The workflows use defined inputs and deterministic calculations, not autonomous language-model agents. [Solution discovery](https://agentskillgrid.com/solutions.json) · [Developer catalog](https://agentskillgrid.com/tool-catalog) · [MCP and API integration](https://agentskillgrid.com/integrations).
+
+## 95 registry tools
 
 [Explore the registry](https://agentskillgrid.com/?utm_source=github&utm_medium=referral) for business economics, workforce calculations, marketing metrics, statistics, and data conversion. Free examples are available without payment. Purchase 100 prepaid credits for $4.99 at [card access](https://agentskillgrid.com/credits?utm_source=github&utm_medium=referral) or use an x402-compatible client at $0.005 USDC per successful registry request. The eight separately hosted workers have independent payment terms.
 
