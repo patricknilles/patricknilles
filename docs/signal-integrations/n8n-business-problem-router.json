@@ -1,0 +1,93 @@
+{
+  "name": "Route a business problem to a specialist workflow (no payment)",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "39197f3a-83b2-4a45-8623-a658bf8d8f54",
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://agentskillgrid.com/api/solutions/match",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\"problem\":\"My sales are increasing but profit margins are falling\"}",
+        "options": {
+          "timeout": 15000
+        }
+      },
+      "id": "bd245de8-99bd-4c23-9740-e97d78ee0418",
+      "name": "Match non-sensitive business problem",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        260,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const r = $input.first().json;\nconst origin = 'https://agentskillgrid.com';\nconst safePath = p => typeof p === 'string' && /^\\/(tools|solutions)\\/[a-z0-9-]+$/.test(p);\nconst matches = (Array.isArray(r.matches) ? r.matches : []).slice(0,5).map(m => ({ id: m.id, title: m.title, reason: m.why || m.desc, kind: m.kind, review_url: safePath(m.path) ? origin+m.path : null, fixed_example_url: typeof m.id==='string' && /^[a-z0-9-]+$/.test(m.id) && safePath(m.path) ? origin+'/api/sample/'+m.id : null }));\nreturn [{json:{status:r.status, intent:r.intent, summary:r.summary, clarification:r.question, matches, next_step:'Review the match and fixed example. This workflow never executes paid work, supplies credentials, or authorizes payment.'}}];"
+      },
+      "id": "94741ad1-52bb-48fb-88bf-8d5feb1299f2",
+      "name": "Prepare human review report",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        540,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## Route business problems safely\nEdit the problem JSON in the HTTP request node. Do not enter confidential company or customer records. Run manually, inspect the suggested routes and clarification, then review the fixed example in a browser. No account, token, subscription, or payment is needed for discovery. The matcher is rule-based, not a general-purpose AI model. Custom executions are separately authorized and paid. [Integration documentation](https://agentskillgrid.com/integrations?utm_source=n8n&utm_medium=template&utm_campaign=problem_router)",
+        "height": 320,
+        "width": 520,
+        "color": 4
+      },
+      "id": "5a37eb8c-4c47-4c2b-8403-b4c729a61cf6",
+      "name": "Setup and safety",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        20,
+        -350
+      ]
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Match non-sensitive business problem",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Match non-sensitive business problem": {
+      "main": [
+        [
+          {
+            "node": "Prepare human review report",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  }
+}
