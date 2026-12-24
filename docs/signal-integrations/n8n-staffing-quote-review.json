@@ -1,0 +1,90 @@
+{
+  "name": "AgentSkillGrid AI – staffing quote review (free fixture)",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "e5f43944-71dd-4ea2-890d-c3959ee8b488",
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "url": "https://agentskillgrid.com/api/sample/workflow-staffing-quote",
+        "options": {
+          "timeout": 10000
+        }
+      },
+      "id": "4c40dd65-39e5-4e51-8d5f-e40a8cd94d32",
+      "name": "Get free quote example",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        240,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "return $input.all().map(({json:s}) => {\nif(s.tool!==\"workflow-staffing-quote\"||s.sample_only!==true)throw Error(\"Expected free fixture\");\nconst target=s.example_request?.target_margin_percent,steps=s.example_result?.steps;\nif(!Number.isFinite(target)||target<0||target>=100||!Array.isArray(steps))throw Error(\"Invalid fixture schema\");\nfunction step(label,unit){const rows=steps.filter(x=>x.label===label);if(rows.length!==1||rows[0].unit!==unit||!Number.isFinite(rows[0].value))throw Error(\"Invalid step: \"+label);return rows[0].value;}\nconst loaded=step(\"Loaded hourly cost\",\"USD/hour\"),minimum=step(\"Minimum bill rate\",\"USD/hour\"),proposed=step(\"Proposed gross margin\",\"%\"),difference=step(\"Weekly target-price shortfall\",\"USD\");\nif(loaded<0||minimum<0||difference<0||proposed>100)throw Error(\"Invalid values\");\nreturn {json:{sample_only:true,status:proposed<target?\"REVIEW_REQUIRED\":\"MEETS_TARGET\",human_approval_required:true,loaded_hourly_cost_usd:loaded,minimum_bill_rate_usd:minimum,target_margin_percent:target,proposed_margin_percent:proposed,weekly_modeled_price_difference_usd:difference,limitations:s.example_result.limitations,note:\"Synthetic demonstration only; not a quote approval or guaranteed recovery.\"}};\n});"
+      },
+      "id": "f5d4624a-4fb9-4aae-88c0-7aea3ef3473a",
+      "name": "Validate and flag for review",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        480,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## Staffing quote margin gate\nManual, free, synthetic example. No credentials or payment required. Run the three nodes and inspect REVIEW_REQUIRED ($24 loaded hourly cost, $32 minimum bill rate, 20% proposed margin vs 25% target). $800/week is a modeled price difference, not recovered revenue. Human review is required even when target is met. Do not use this fixture as a real quote. Custom calls are separately metered; configure and explicitly authorize payment separately. [Tool and schema](https://agentskillgrid.com/tools/workflow-staffing-quote?utm_source=n8n&utm_medium=template&utm_campaign=staffing_quote_dec24). **Disclosure:** template maintained by AgentSkillGrid AI's owner.",
+        "height": 310,
+        "width": 580
+      },
+      "id": "14d6fbb6-8b8f-49c5-879f-f1d03756dbf8",
+      "name": "Read me",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        0,
+        -360
+      ]
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Get free quote example",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get free quote example": {
+      "main": [
+        [
+          {
+            "node": "Validate and flag for review",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "tags": []
+}
