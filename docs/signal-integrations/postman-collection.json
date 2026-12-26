@@ -1,7 +1,7 @@
 {
   "info": {
     "name": "AgentSkillGrid AI | Free developer examples",
-    "description": "Four read-only public endpoints for exploring AgentSkillGrid AI. No credentials, payment or personal data required. Fixed samples are illustrative rather than customizable. Do not loop or bypass service limits. For custom paid tool usage, review terms and checkout at https://agentskillgrid.com/credits?utm_source=github&utm_medium=referral&utm_campaign=postman_examples . Request workflow help at https://agentskillgrid.com/demo?utm_source=github&utm_medium=referral&utm_campaign=postman_examples .",
+    "description": "Five read-only public endpoints for exploring AgentSkillGrid AI. No credentials, payment or personal data required. Fixed samples are illustrative rather than customizable. Do not loop or bypass service limits. For custom paid tool usage, review terms and checkout at https://agentskillgrid.com/credits?utm_source=github&utm_medium=referral&utm_campaign=postman_examples . Request workflow help at https://agentskillgrid.com/demo?utm_source=github&utm_medium=referral&utm_campaign=postman_examples .",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },
   "variable": [
@@ -117,6 +117,52 @@
               "pm.test(\"Returns HTTP 200\", () => pm.response.to.have.status(200));",
               "pm.test(\"Returns JSON\", () => pm.response.to.be.json);",
               "pm.test(\"Contains OpenAPI paths\", () => pm.expect(pm.response.json().paths).to.be.an(\"object\"));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Staffing quote margin gate — free fixed sample",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/sample/workflow-staffing-quote",
+        "description": "Inspect the free synthetic contract staffing quote before using the paid tool. With $20/hr pay and 20% supplied burden, loaded cost is $24/hr. A $30/hr proposed bill rate yields 20% gross margin versus a 25% target and $32/hr minimum bill rate. At 10 workers × 40 hours, $800 is a modeled weekly pricing difference, not recovered revenue. Regular hours only; excludes overtime, fixed costs, taxes beyond supplied burden and legal/payroll rules. Human review is required. Fixed sample only; no credentials, custom inputs or payment. Inspect the schema at https://agentskillgrid.com/tools/workflow-staffing-quote?utm_source=github&utm_medium=integration&utm_campaign=postman_staffing_quote . The existing entry pack is 3 custom runs for $1.49 plus applicable tax; purchase/execute separately only when authorized."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Returns HTTP 200\", () => pm.response.to.have.status(200));",
+              "pm.test(\"Returns JSON\", () => pm.response.to.be.json);",
+              "const data = pm.response.json();",
+              "pm.test(\"Correct fixed fixture; no custom execution\", () => {",
+              "  pm.expect(data.tool).to.eql(\"workflow-staffing-quote\");",
+              "  pm.expect(data.sample_only).to.eql(true);",
+              "});",
+              "pm.test(\"Target margin is 25%\", () => pm.expect(data.example_request.target_margin_percent).to.eql(25));",
+              "function exactStep(label, unit, value) {",
+              "  const rows = data.example_result.steps.filter(row => row.label === label);",
+              "  pm.expect(rows.length).to.eql(1);",
+              "  pm.expect(rows[0].unit).to.eql(unit);",
+              "  pm.expect(rows[0].value).to.eql(value);",
+              "  return rows[0].value;",
+              "}",
+              "pm.test(\"Loaded hourly cost $24/hr\", () => exactStep(\"Loaded hourly cost\", \"USD/hour\", 24));",
+              "pm.test(\"Minimum bill rate $32/hr\", () => exactStep(\"Minimum bill rate\", \"USD/hour\", 32));",
+              "pm.test(\"Proposed gross margin 20% is below target (human review)\", () => {",
+              "  const proposed = exactStep(\"Proposed gross margin\", \"%\", 20);",
+              "  if (!(proposed < data.example_request.target_margin_percent)) throw new Error(\"Expected review flag\");",
+              "});",
+              "pm.test(\"Modeled weekly price difference $800 (not recovered revenue)\", () => exactStep(\"Weekly target-price shortfall\", \"USD\", 800));"
             ]
           }
         }
