@@ -8,6 +8,12 @@
 
 I work at the intersection of recruiting, staffing, and enterprise business development. My background includes building client relationships, developing strategic partnerships, and leading the adoption of recruiting technology. I publish practical ways to evaluate staffing delivery and use AI while keeping recruiters accountable for candidate relationships and hiring recommendations.
 
+## Vacancy cost sensitivity calculator
+
+[Run the calculator](https://patricknilles.github.io/patricknilles/#calculator) or [inspect the calculation](docs/index.html). It runs locally in your browser. Compare the planned improvement with half the change in hiring time at 50%, 70% and 90% recovery. The CSV includes your entered scenario plus six sensitivity cases.
+
+For example, ten roles filled 20 days sooner at $300 per day and 70% recovery generate $42,000 of recoverable value. Subtracting $25,000 of recruiting investment leaves $17,000. Saving only ten days turns that into a $4,000 loss. These are illustrative inputs.
+
 ## Areas of Focus
 
 - **Enterprise Revenue & Growth** — Scaling business operations through strategic planning, market expansion, and revenue optimization across diverse industries.
@@ -22,7 +28,8 @@ I work at the intersection of recruiting, staffing, and enterprise business deve
 - **LinkedIn**: https://www.linkedin.com/in/patricknilles/
 - **Medium**: https://medium.com/@patricknilles
 - **YouTube**: https://www.youtube.com/@patrick-nilles
-- **Professional website**: https://sites.google.com/view/patrick-nilles/
+- [PatrickNilles.com | Executive strategy and operating guides](https://patricknilles.com/)
+- [Google Sites resource directory](https://sites.google.com/view/patrick-nilles/)
 - **Business commentary on X**: https://x.com/PairsGuy
 
 ## Selected Writing
