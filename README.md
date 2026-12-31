@@ -49,6 +49,7 @@ I write about staffing growth, workforce decisions, practical AI and strategic p
 
 - [Interactive workforce investment calculator](https://patricknilles.github.io/patricknilles/#calculator): a transparent scenario model with adjustable hiring assumptions and no data collection.
 - [2027 workforce planning brief](https://patricknilles.github.io/patricknilles/workforce-planning-2027.html): a practical framework drawing on Census, BLS and NIST research.
+- [Staffing handoff review and checklist](https://patricknilles.com/resources.html#staffing-handoff-review): diagnose conversion losses from ten opportunities and choose a focused 30-day operating experiment.
 - [Source code](docs/index.html).
 - [AgentSkillGrid AI — specialist AI agent tools](https://patricknilles.github.io/patricknilles/agent-tools.html): specialist APIs for webpage extraction, JSON/CSV conversion, grants, domains, companies, payment preflight and jobs. Evidence-matching paid access remains on security hold. [Machine-readable capability catalog](docs/agent-tools.json) · [Agent discovery guide](docs/llms.txt) · [Developer quickstart](docs/agent-tools.md).
 
